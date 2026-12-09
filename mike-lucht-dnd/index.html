@@ -190,6 +190,13 @@
       .settle li { margin-bottom: .45rem; }
       .settle li:last-child { margin-bottom: 0; }
 
+      /* ---------- Feedback ---------- */
+      .feedback { background: var(--surface); border: 1px solid var(--line); border-radius: .7rem; padding: 1.15rem 1.25rem; box-shadow: var(--shadow); }
+      .feedback h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+      .feedback p { margin: 0 0 1rem; color: var(--ink-soft); max-width: 46rem; }
+      .btn { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .6rem 1.3rem; background: var(--accent); color: var(--hero-ink); font-family: "Cinzel", "Spectral", Georgia, serif; font-weight: 700; font-size: 1rem; letter-spacing: .02em; text-decoration: none; border-radius: .55rem; }
+      .btn:hover { text-decoration: underline; }
+
       footer { border-top: 2px solid var(--line-strong); margin-top: 3rem; padding: 1.3rem 0 2.2rem; color: var(--ink-faint); font-size: .94rem; }
       footer p { margin: 0 0 .35rem; }
       .nav-jump { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
@@ -512,6 +519,14 @@
             <li><strong>Franklin&rsquo;s kill score.</strong> At 10 points per kill, it was called at 870 early in the Dec 5 session, &ldquo;getting up to 900&rdquo; during the second fight, and &ldquo;so close to 2,000 points&rdquo; at the end. Those numbers do not reconcile. Which is it?</li>
             <li><strong>The bastet counter.</strong> The party&rsquo;s separate kill counter was called at 759 mid-session, after the fishermen room. The player tracking it said the entry holding the count had vanished, guessed the number was 60, and entered 60 into the party inventory. Somebody confirm the real number.</li>
           </ol>
+        </div>
+      </section>
+
+      <section aria-labelledby="feedback-h">
+        <div class="feedback">
+          <h2 id="feedback-h">Feedback &amp; updates</h2>
+          <p>Spot something worth fixing or adding? Use the form to send feedback on this page, an update for the journal (loot gained, HP changes, a detail that is wrong), or a correction. Izaak reviews every submission before anything goes on the page.</p>
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfIaQzJbogrI7J4tRd12UCWRN-l60ojr7ABf4gHrNmHpk5ueg/viewform" target="_blank" rel="noopener noreferrer">Send feedback or an update</a>
         </div>
       </section>
 
