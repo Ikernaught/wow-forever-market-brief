@@ -55,6 +55,10 @@ h3{font-size:1.05rem}
 .alert h3{margin-top:14px;font-size:.98rem}
 .alert ul{margin:6px 0 0;padding-left:20px}
 .alert li{margin:5px 0;font-size:.95rem}
+.alert-standalone{margin-top:38px}
+.alert details{margin-top:12px;border-top:1px dashed var(--warn);padding-top:10px}
+.alert summary{cursor:pointer;font-weight:700;color:var(--warn);font-size:.98rem}
+.alert details p{margin:8px 0 0}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
 .toc a{border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:600;min-height:36px;display:inline-flex;align-items:center}
 .toc a:hover{border-color:var(--gold)}
@@ -221,29 +225,6 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
 
   <p class="note-line">Now in effect: AH Ledger's free tier 30 day history cap is now in effect as of Dec 10, 2026. This run's reads were complete with no thinning observed yet, and longer-history comparisons may still shift or drop in coming runs. Full note before Sources, below.</p>
 
-
-  <div class="alert" role="note">
-    <h2>Latest official hotfixes: Dec 9, 2026</h2>
-    <p>No new economy-relevant official hotfix since the Dec 9, 2026 notes (checked Dec 10, 2026, about 10:04 AM CST). The Dec 9, 2026 official hotfixes remain the newest official notes. World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now affect players in all capital cities and no longer in the listed starting zones. Darkmoon Faire Decks are now operational. An Enchanting fix: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant +5 Defense as stated.</p>
-    <p>Dec 10, 2026 client hotfixes are reported via Raidbots data; Blizzard has posted no notes for them. In that data: Tier 1 sets gain a second 4-piece bonus, the Onyxia enrage timer is now 12 minutes, and the pet auto attack reduction is eased to 17 percent. No deposit, bag, or profession cost change appears in any of these.</p>
-    <p>No deposit, bag, or profession cost change in the Dec 9 notes; the Dec 8 Craftsman's Writs changes stand. The deposit stays at the 1 copper minimum, live, and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central): Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA reset Tue Dec 15, 2026.</p>
-    <p>The Dec 8 Craftsman's Writs changes remain the latest economy change. Dec 8, 2026 hotfixes: Craftsman's Writs are now one-time completion quests (were daily). Reputation gains rose: Journeyman writs give 175 reputation (was 75) and up to 1 gold (was 50 silver); Expert writs give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold), now requiring level 20; Artisan writs give 300 reputation (was 200) and up to 6 gold (was 2 gold), now requiring level 35. The crafting cost of many reputation recipes was significantly reduced. Writs are slightly more common than before.</p>
-    <p>Two new one-time quests: "You're Hired!" asks for 3 additional stocked Waylaid Crates and grants 3,000 reputation, 25 Merchant's Favor, and a Sealed Journeyman Writ; "Special Deliveries" asks for 3 fulfilled Craftsman's Writs and grants 4,000 reputation, 30 Merchant's Favor, and a choice of a sealed writ. A bug that made stocking Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores grant a lower tier crate was fixed.</p>
-    <p>New this week, reported Dec 10, 2026: the weekly In Demand gold quest is now Blackrock Legal Records (items from the final bosses of Upper Blackrock Spire, Lower Blackrock Spire, and Blackrock Depths, chance at 100 gold, from Pix Xizzix in Booty Bay).</p>
-    <p>Practical read: stocked Waylaid Crates and writ items just gained a one-time demand bump, and reputation recipe crafting got cheaper; writs are no longer a daily repeatable gold source.</p>
-    <p>Dec 7, 2026 hotfixes stand: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires presence at the encounter, so cleared Dire Maul instances can no longer be sold for those rewards. Hidden off-screen Hunter and Priest talents were removed with points refunded, and the Dec 4 class tuning is live. This one is economy relevant: a paid shortcut to Tribute loot is closed.</p>
-    <p>Verified Dec 7: the vendor price cut is verified. Six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</p>
-    <p>Wowhead reports NA maintenance extended on Dec 8, 2026.</p>
-    <p>Datamined, unverified by official notes: a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, which makes Nature Resistance gear matter more for the Dec 9 raids.</p>
-    <p>The Dec 4 and Dec 7 pre-raid class tuning stands. The official Dec 3 hotfix also stands: Dire Maul Tribute buffs no longer persist through death.</p>
-    <h3>Standing economy items</h3>
-    <ul>
-      <li><strong>Nov 19:</strong> Motes of Unstable Magic are soulbound. Do not buy them; they cannot be traded or listed.</li>
-      <li><strong>Nov 20:</strong> dungeon resets capped at 5 per hour (was 10).</li>
-      <li><strong>Nov 25:</strong> Revelation enchant nerfed; Rogue poisons and Blinding Powder are temporarily bind on pickup. Do not buy them to resell.</li>
-      <li><strong>Dec 1:</strong> Stamina gives more health, and bandages, food, and potions restore 25 percent more. That supports consumable demand into the Dec 9 raids.</li>
-    </ul>
-  </div>
 </header>
 
 <nav class="toc" aria-label="Sections">
@@ -257,7 +238,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
       <li><strong>Sell the herbs you gather.</strong> Herbs are the strongest sustained move in the house (see the graded sell call below).</li>
       <li><strong>Sell the potions and elixirs you already hold.</strong> Potions +33.2% and Elixirs +32.5% are strong on raid day two; list what you hold or have crafted, and do not buy to resell.</li>
       <li><strong>There is no open small buy left.</strong> The Bags small buy closed by invalidation at the 2:04 AM run when its tile printed +31.5%; the tile has since fallen back to -1.7% and the call stays closed, so the under 10g lane holds no open small buys.</li>
-      <li><strong>Build the Dec 7 and Dec 9 raid basket tranches</strong> as one raid plan; the Dec 7 tranche is overdue and the Dec 9 tranche is due, with raids open since Dec 9.</li>
+      <li><strong>Do not start the raid basket launch build now.</strong> The Dec 7 and Dec 9 tranches were the launch build and are closed for new buying; if you already built them, hold or list what you have. The Dec 15 restock (Tue Dec 15, up to 10g) is conditional on raid demand still holding.</li>
       <li><strong>Do not chase spike tiles.</strong> Swiftthistle +121.7 percent, Gromsblood +98.2 percent, and Dreamfoil +93.9 percent are thin drill-down moves; the three extreme tiles from the 2:04 AM run have normalized, confirming they were likely thin-data distortions; none of these is a buy signal.</li>
       <li><strong>Protect the training and riding fund.</strong> No call on this page may use it.</li>
     </ol>
@@ -302,6 +283,35 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
     <button type="button" class="prof-clear" id="profClearBtn">Show everything</button>
   </div>
   <p class="small" style="margin:12px 0 0">General items are the ones not tied to one profession, like the Elemental and Other reagents tiles. They are hidden while a filter is on, unless you turn on "Show general items too".</p>
+</section>
+
+<section id="hotfixes" aria-label="Latest official hotfixes">
+  <div class="alert alert-standalone" role="note">
+    <h2>Latest official hotfixes: Dec 9, 2026</h2>
+    <p>The newest official notes are the Dec 9, 2026 hotfixes. There is no deposit, bag, or profession cost change in them, and the deposit stays at the 1 copper minimum. The Dec 8 Craftsman's Writs changes are the latest economy change. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central).</p>
+    <details>
+      <summary>Full hotfix detail</summary>
+      <p>No new economy-relevant official hotfix since the Dec 9, 2026 notes (checked Dec 10, 2026, about 10:04 AM CST). The Dec 9, 2026 official hotfixes remain the newest official notes. World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now affect players in all capital cities and no longer in the listed starting zones. Darkmoon Faire Decks are now operational. An Enchanting fix: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant +5 Defense as stated.</p>
+          <p>Dec 10, 2026 client hotfixes are reported via Raidbots data; Blizzard has posted no notes for them. In that data: Tier 1 sets gain a second 4-piece bonus, the Onyxia enrage timer is now 12 minutes, and the pet auto attack reduction is eased to 17 percent. No deposit, bag, or profession cost change appears in any of these.</p>
+          <p>No deposit, bag, or profession cost change in the Dec 9 notes; the Dec 8 Craftsman's Writs changes stand. The deposit stays at the 1 copper minimum, live, and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central): Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA reset Tue Dec 15, 2026.</p>
+          <p>The Dec 8 Craftsman's Writs changes remain the latest economy change. Dec 8, 2026 hotfixes: Craftsman's Writs are now one-time completion quests (were daily). Reputation gains rose: Journeyman writs give 175 reputation (was 75) and up to 1 gold (was 50 silver); Expert writs give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold), now requiring level 20; Artisan writs give 300 reputation (was 200) and up to 6 gold (was 2 gold), now requiring level 35. The crafting cost of many reputation recipes was significantly reduced. Writs are slightly more common than before.</p>
+          <p>Two new one-time quests: "You're Hired!" asks for 3 additional stocked Waylaid Crates and grants 3,000 reputation, 25 Merchant's Favor, and a Sealed Journeyman Writ; "Special Deliveries" asks for 3 fulfilled Craftsman's Writs and grants 4,000 reputation, 30 Merchant's Favor, and a choice of a sealed writ. A bug that made stocking Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores grant a lower tier crate was fixed.</p>
+          <p>New this week, reported Dec 10, 2026: the weekly In Demand gold quest is now Blackrock Legal Records (items from the final bosses of Upper Blackrock Spire, Lower Blackrock Spire, and Blackrock Depths, chance at 100 gold, from Pix Xizzix in Booty Bay).</p>
+          <p>Practical read: stocked Waylaid Crates and writ items just gained a one-time demand bump, and reputation recipe crafting got cheaper; writs are no longer a daily repeatable gold source.</p>
+          <p>Dec 7, 2026 hotfixes stand: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires presence at the encounter, so cleared Dire Maul instances can no longer be sold for those rewards. Hidden off-screen Hunter and Priest talents were removed with points refunded, and the Dec 4 class tuning is live. This one is economy relevant: a paid shortcut to Tribute loot is closed.</p>
+          <p>Verified Dec 7: the vendor price cut is verified. Six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</p>
+          <p>Wowhead reports NA maintenance extended on Dec 8, 2026.</p>
+          <p>Datamined, unverified by official notes: a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, which makes Nature Resistance gear matter more for the Dec 9 raids.</p>
+          <p>The Dec 4 and Dec 7 pre-raid class tuning stands. The official Dec 3 hotfix also stands: Dire Maul Tribute buffs no longer persist through death.</p>
+          <h3>Standing economy items</h3>
+          <ul>
+            <li><strong>Nov 19:</strong> Motes of Unstable Magic are soulbound. Do not buy them; they cannot be traded or listed.</li>
+            <li><strong>Nov 20:</strong> dungeon resets capped at 5 per hour (was 10).</li>
+            <li><strong>Nov 25:</strong> Revelation enchant nerfed; Rogue poisons and Blinding Powder are temporarily bind on pickup. Do not buy them to resell.</li>
+            <li><strong>Dec 1:</strong> Stamina gives more health, and bandages, food, and potions restore 25 percent more. That supports consumable demand into the Dec 9 raids.</li>
+          </ul>
+    </details>
+  </div>
 </section>
 
 <section id="heatmap">
@@ -370,9 +380,9 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
     <p class="calls-group-sub">Every closed call, kept short with its grade and the print that would reopen it. None of these is a live call, and none carries a timing line.</p>
     <div class="grid">
     <article class="card" data-profs="tailoring leatherworking"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Bags, small: Closed by invalidation</h3>
-      <p>Closed by invalidation at the 2:04 AM run. Its rule was invalidated if the Bags tile spikes above +20%, and the Bags tile printed +31.5% at that run. The tile has since fallen back to -1.7% and the call stays closed. Benchmark was Small Silk Pack, last print US 24s 50c on Nov 12, 2026; size was up to 5g, from the under 10g lane. The under 10g lane holds no open small buys. It reopens only if the tile settles back under +20% on a verified read.</p></article>
+      <p>Closed by invalidation at the 2:04 AM run. Its rule was invalidated if the Bags tile spikes above +20%, and the Bags tile printed +31.5% at that run. The tile has since fallen back to -1.7% and the call stays closed. Benchmark was Small Silk Pack, last print US 24s 50c on Nov 12, 2026; size was up to 5g, from the under 10g lane. The under 10g lane holds no open small buys. It reopens only if the tile settles back under +20%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
     <article class="card" data-profs="enchanting"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Enchanting materials, small: Closed by invalidation</h3>
-      <p>Closed by invalidation on Dec 9, 2026. Its rule was "Invalidated if the TSM tile spikes above +50%", and the Enchanting reagents tile printed +267.2% at that run. That tile print is extreme and likely thin-data (the tile sat at -0.9% to -1.1% all day), so it is not treated as a confirmed item price; the invalidation rule still fired as written. Benchmark was Strange Dust US 1s 8c (Nov 12, 2026); size was up to 5g. It reopens only if the tile settles back under +50% on a verified read.</p></article>
+      <p>Closed by invalidation on Dec 9, 2026. Its rule was "Invalidated if the TSM tile spikes above +50%", and the Enchanting reagents tile printed +267.2% at that run. That tile print is extreme and likely thin-data (the tile sat at -0.9% to -1.1% all day), so it is not treated as a confirmed item price; the invalidation rule still fired as written. Benchmark was Strange Dust US 1s 8c (Nov 12, 2026); size was up to 5g. It reopens only if the tile settles back under +50%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
     <article class="card" data-profs="cooking"><span class="tag avoid">Buy · Closed · Won</span><h3>Buy Cooking 1 to 300: Closed Won</h3>
       <p>The Timesaver price (Timesaver is a Forever profession cost calculator site) rose through the 4g invalidation line; last print 4g 2s on Nov 21, 2026, still above the line. Reopens only if the cost falls back under 4g.</p></article>
     <article class="card" data-profs="skinning leatherworking"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Leather and hides, same day: Closed Flat by invalidation</h3>
@@ -397,7 +407,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
     <article class="card" data-profs="enchanting"><span class="tag sell">Check first</span><h3>Disenchant check before you vendor greens</h3>
       <p>The Enchanting tile has normalized to -39.7% this run after printing an extreme +186.5% at the 2:04 AM run, confirming that print was likely thin-data and not a confirmed item price (drill-downs from the Dec 6, 6:04 AM run: Lesser Magic Essence +19.9%, Strange Dust +8.8% as a tile move, Dream Dust -19.0%, Vision Dust -9.1%, Illusion Dust -33.9%, Soul Dust +2.8%), and the AH Ledger gold meta, Dec 8, 2026 edition, lists Illusion Dust among the fastest sellers game wide at about 37,000 a day near 8s. If the disenchant value beats the vendor price, disenchant; if not, vendor it and move on.</p></article>
     <article class="card" data-profs="alchemy cooking first-aid"><span class="tag hold">Build by dates</span><h3>Raid-consumable inputs</h3>
-      <p>Build by the basket dates below and follow the checklist. The Dec 1 hotfix made potions, food, and bandages restore 25 percent more, and the Potions (+33.2%) and Elixirs (+32.5%) tiles are strong on raid day two. Buy inside the basket caps; do not pay spike prices.</p></article>
+      <p>Follow the basket below: the launch build is closed for new buying, so hold or list what you have. The Dec 1 hotfix made potions, food, and bandages restore 25 percent more, and the Potions (+33.2%) and Elixirs (+32.5%) tiles are strong on raid day two. Buy inside the basket caps; do not pay spike prices.</p></article>
     </div>
   </div>
 </section>
@@ -412,9 +422,9 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
       </ul></div>
     <div class="lane"><h3><span class="amt">10 to 50g</span></h3><p class="small" style="margin:0">The whole raid basket lives here, split by tranche below.</p>
       <ul>
-        <li>By Dec 7: up to 25g.</li>
-        <li>By Dec 9: up to 15g.</li>
-        <li>By the first weekly reset after Dec 9 (Tue Dec 15): up to 10g.</li>
+        <li>By Dec 7: up to 25g (launch build, closed).</li>
+        <li>By Dec 9: up to 15g (launch build, closed).</li>
+        <li>By the first weekly reset after Dec 9 (Tue Dec 15): up to 10g, conditional on raid demand still holding at the reset; if demand has cooled, skip it and keep the gold.</li>
       </ul></div>
     <div class="lane"><h3><span class="amt">50g+</span></h3><p class="small" style="margin:0">Nothing gets a buy here today.</p>
       <ul>
@@ -425,16 +435,16 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
 
 <section id="raid-basket">
   <div class="sec-head"><h2>Raid basket: Dec 9 raids</h2>
-  <p>Barrow Deeps, Hyjal Summit, and Onyxia's Lair opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), and it is now raid day two. The Dec 7 tranche is overdue and the Dec 9 tranche is due, so both stay on the checklist as one raid plan, from the 10 to 50g lane at most, never from the mount fund. Work the checklist top to bottom: the Dec 7 pieces first, raid consumables next, and the restock leg by the first reset (Tue Dec 15). A tranche is one dated batch of the build. Every item is capped at 1 to 2 weeks of expected demand. The Black Lotus lesson: in 2020 a Blizzard spawn increase crashed Black Lotus by about 87 percent, so never hoard deep on any single input.</p>
-  <p>Gold split of the 10 to 50g lane: the Dec 7 and Dec 9 tranches run as one raid plan, up to 40g combined (up to 25g plus up to 15g); by the first weekly reset after Dec 9 (Tue Dec 15) up to 10g. Combined basket spending never goes above the 50g lane ceiling.</p></div>
+  <p>Barrow Deeps, Hyjal Summit, and Onyxia's Lair opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), and it is now raid day two. The Dec 7 and Dec 9 tranches were the launch build. That build is now complete or expired for new buying: if you already built them, hold or list what you have under the consumable guidance on this page; if you did not build them, do not start building the launch stockpile now. The basket came from the 10 to 50g lane at most, never from the mount fund. A tranche is one dated batch of the build. Every item is capped at 1 to 2 weeks of expected demand. The Black Lotus lesson: in 2020 a Blizzard spawn increase crashed Black Lotus by about 87 percent, so never hoard deep on any single input.</p>
+  <p>Gold split of the 10 to 50g lane: the Dec 7 and Dec 9 tranches were the closed launch build, up to 40g combined (up to 25g plus up to 15g); the restock leg by the first weekly reset after Dec 9 (Tue Dec 15) is up to 10g and conditional. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold. Combined basket spending never goes above the 50g lane ceiling.</p></div>
   <div class="basket">
-    <p class="raid-plan">Raid plan: the Dec 7 batch is overdue and the Dec 9 batch is due, with raids open since Dec 9, so both stay on the checklist as one plan with up to 40g combined (up to 25g plus up to 15g). Spend in this order: first the Black Lotus token and the flask inputs (Black Lotus token only, at most 1 to 2), then fire protection and fire resistance potions and their materials, then raid health and mana potions and the Waylaid Crate and Craftsman's Writ materials with what is left. The restock leg is due by the first weekly reset after Dec 9 (Tue Dec 15), up to 10g, and combined spending never goes above the 50g lane ceiling.</p>
-    <div class="tranche-head">By Dec 7 <span>Overdue · Flask inputs and fire protection first</span></div>
+    <p class="raid-plan">Raid plan: Launch build closed: the Dec 7 and Dec 9 batches were the launch stockpile, up to 40g combined (up to 25g plus up to 15g). Do not start that build now. If you already built it, hold or list the pieces under the consumable guidance; the Black Lotus token rule (token only, at most 1 to 2) and the 50g lane ceiling still stand. The restock leg is by the first weekly reset after Dec 9 (Tue Dec 15), up to 10g. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold.</p>
+    <div class="tranche-head">By Dec 7: Launch build, closed <span>Flask inputs and fire protection first</span></div>
     <div class="basket-row" data-profs="alchemy herbalism"><span><span class="box" aria-hidden="true"></span><strong>Flask inputs, including Black Lotus.</strong> Black Lotus, TSM item page checked Dec 10, 2026: the page header shows Market 12g 26s, trend up 17.43 percent, quantity 562; the same page's Auction Stats section lists Market Value 13g 57s (up 34.48 percent), available quantity 371, Min Buyout 13g 82s, Historical 10g 9s. The two sections of the same page disagree, so treat the token size as the cap either way. Also: fire protection and fire resistance potions and their materials.</span><span class="cap">Up to 25g · Black Lotus token only: at most 1 to 2, never above the 50g ceiling</span></div>
-    <div class="tranche-head">By Dec 9 <span>Due · Raids opened Dec 9</span></div>
+    <div class="tranche-head">By Dec 9: Launch build, closed <span>Raids opened Dec 9</span></div>
     <div class="basket-row" data-profs="alchemy"><span><span class="box" aria-hidden="true"></span><strong>Health and mana potions; Waylaid Crate and Craftsman's Writ materials.</strong></span><span class="cap">Up to 15g</span></div>
-    <div class="tranche-head">By the first weekly reset after Dec 9 (Tue Dec 15) <span>Restock leg</span></div>
-    <div class="basket-row" data-profs="alchemy cooking fishing"><span><span class="box" aria-hidden="true"></span><strong>Elixirs and raid food.</strong></span><span class="cap">Up to 10g</span></div>
+    <div class="tranche-head">By the first weekly reset after Dec 9 (Tue Dec 15): Conditional <span>Restock leg, conditional</span></div>
+    <div class="basket-row" data-profs="alchemy cooking fishing"><span><span class="box" aria-hidden="true"></span><strong>Elixirs and raid food.</strong></span><span class="cap">Up to 10g</span><p>Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold.</p></div>
   </div>
 </section>
 
