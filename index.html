@@ -196,6 +196,13 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
 [data-filter-hidden]{display:none !important}
 .prof-empty{border:1.5px dashed var(--line);border-radius:12px;padding:16px;background:var(--surface2);font-size:.95rem;color:var(--muted);margin-top:10px}
 .prof-empty strong{color:var(--ink)}
+
+  details.trim{margin:0 0 14px;border:1px solid #d8c690;border-radius:10px;background:#fffdf4}
+  details.trim>summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:1.05rem;color:#3a2c07;list-style:none}
+  details.trim>summary::-webkit-details-marker{display:none}
+  details.trim>summary::before{content:"\25B8  "}
+  details.trim[open]>summary::before{content:"\25BE  "}
+  details.trim>section{border-top:1px solid #e7dcbc}
 </style>
 </head>
 <body>
@@ -283,6 +290,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   <p class="small" style="margin:12px 0 0">General items are the ones not tied to one profession, like the Elemental and Other reagents tiles. They are hidden while a filter is on, unless you turn on "Show general items too".</p>
 </section>
 
+<details class="trim" id="trim-hotfixes"><summary>Latest official news: Dec 10, 2026 raid adjustments, now live</summary>
 <section id="hotfixes" aria-label="Latest official hotfixes">
   <div class="alert alert-standalone" role="note">
     <h2>Latest official news: Dec 10, 2026 raid adjustments, now live</h2>
@@ -312,6 +320,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-heatmap"><summary>Heat map: what is moving on your house</summary>
 <section id="heatmap">
   <div class="sec-head"><h2>Heat map: what is moving on your house</h2>
   <p>Category tiles from TradeSkillMaster for Normal Alliance US, read live Dec 10, 2026, about 10:05 PM CST (Forever and [US] Normal - Alliance verified). A tile is the summary box for a whole category; the percentages rest on about three weeks of Forever history. A tile move is not an item price. Item drill-downs for Herb and Cloth were read this run; Flasks and Phials was not visible as a tile this run, so no current figure is carried for it; Elemental is +5.9 percent this run; the remaining categories carry no new drill-down. The three extreme tiles from the 2:04 AM run normalized in the morning and kept sliding (Leather reagents now -42.3%, Enchanting reagents now -47.0%, Explosives and Devices now -24.5%), confirming they were likely thin-data distortions, not confirmed item prices, and no buy or sell call is built on them.</p></div>
@@ -324,6 +334,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   <p style="margin-top:14px">Biggest movers, in plain text: Elixirs rose 36.9 percent, the largest ordinary tile gain; Potions rose 36.8 percent and Herb reagents rose 22.3 percent on raid day two; Food and Drink rose 11.6 percent. Enchanting reagents fell 47.0 percent, the largest tile drop, Leather reagents fell 45.0 percent, Explosives and Devices fell 26.0 percent, and Bags fell to -9.0 percent (the tile that closed the small Bags buy at the 2:04 AM run when it printed +31.5%). Flasks and Phials was not a top-level tile this run; it appeared only in the Consumables drill-down at +8.0 percent.</p>
 </section>
 
+</details>
+<details class="trim" id="trim-buy"><summary>Calls for Normal Alliance US</summary>
 <section id="buy">
   <div class="sec-head"><h2>Calls for Normal Alliance US</h2>
   <p>The calls are split into <strong>Open now</strong>, <strong>Closed calls</strong>, and <strong>Ongoing guidance, not a call</strong>. A "print" means one recorded price reading for an item. Prices are listing medians from player scans, not confirmed sales. Every open card carries its basis, a benchmark or price line, a size, confidence, risk, horizon, invalidation, and a timing line.</p></div>
@@ -417,6 +429,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-budget"><summary>Budget lanes: which gold a call is allowed to use</summary>
 <section id="budget">
   <div class="sec-head"><h2>Budget lanes: which gold a call is allowed to use</h2><p>Every call on this page belongs to a lane. If a call does not fit your spare gold, it is not a call for you today, whatever its grade.</p></div>
   <div class="protect"><b>Protected gold, never used by any call:</b> training about 207g total; riding at level 40, 100g; dual spec at level 40, 50g; epic riding at level 60, 1,000g (Timesaver notes the 1,000g includes a free epic mount).</div>
@@ -438,6 +452,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-raid-basket"><summary>Raid basket: Dec 9 raids</summary>
 <section id="raid-basket">
   <div class="sec-head"><h2>Raid basket: Dec 9 raids</h2>
   <p>Barrow Deeps, Hyjal Summit, and Onyxia's Lair opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), and it is now raid day two. The Dec 7 and Dec 9 tranches were the launch build. That build is now complete or expired for new buying: if you already built them, hold or list what you have under the consumable guidance on this page; if you did not build them, do not start building the launch stockpile now. The basket came from the 10 to 50g lane at most, never from the mount fund. A tranche is one dated batch of the build. Every item is capped at 1 to 2 weeks of expected demand. The Black Lotus lesson: in 2020 a Blizzard spawn increase crashed Black Lotus by about 87 percent, so never hoard deep on any single input.</p>
@@ -453,6 +469,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-scorecard"><summary>Scorecard</summary>
 <section id="scorecard">
   <div class="sec-head"><h2>Scorecard</h2></div>
   <div class="info">
@@ -463,6 +481,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-chart"><summary>Listed value, Normal Alliance US (AH Ledger)</summary>
 <section id="chart">
   <div class="sec-head"><h2>Listed value, Normal Alliance US (AH Ledger)</h2><p>One series only: the AH Ledger economy crawl's listed value for this house, last reading of each day, in gold.</p></div>
   <div class="chart-box">
@@ -506,6 +526,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-context"><summary>Market context</summary>
 <section id="context">
   <div class="sec-head"><h2>Market context</h2></div>
   <div class="info">
@@ -532,6 +554,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-professions"><summary>Profession costs</summary>
 <section id="professions">
   <div class="sec-head"><h2>Profession costs</h2>
   <p>Profession costs to 300, Timesaver calculator, US Alliance. Last priced Nov 21, 2026, so treat these as stale until re-priced.</p></div>
@@ -548,6 +572,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-timeline"><summary>Key dates</summary>
 <section id="timeline">
   <div class="sec-head"><h2>Key dates</h2></div>
   <ul class="dates">
@@ -581,6 +607,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </ul>
 </section>
 
+</details>
+<details class="trim" id="trim-watchouts"><summary>Watch-outs and open questions</summary>
 <section id="watchouts">
   <div class="sec-head"><h2>Watch-outs and open questions</h2></div>
   <div class="info">
@@ -599,11 +627,15 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   </div>
 </section>
 
+</details>
+<details class="trim" id="trim-dec10-note"><summary>Dec 10: AH Ledger history cap is now in effect</summary>
 <section id="dec10-note" aria-label="December 10: AH Ledger history cap in effect">
   <div class="dec10-note"><h2>Dec 10: AH Ledger history cap is now in effect</h2>
   <p>From Dec 10, 2026, the AH Ledger free tier keeps only 30 days of history; the site licence is $29 a month. TradeSkillMaster figures are unaffected. The cap is now in effect and this run's reads were complete with no thinning observed yet, and no data point on this page was missing behind the cap. Longer-history comparisons (the chart's early points, deal counts, and meta comparisons) may still shift or drop in coming runs. If AH Ledger data actually thins, this note will say what changed rather than dropping silently.</p></div>
 </section>
 
+</details>
+<details class="trim" id="trim-sources"><summary>Sources</summary>
 <section id="sources">
   <div class="sec-head"><h2>Sources</h2></div>
   <ul class="sources-list">
@@ -618,6 +650,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   <p style="margin-top:12px">Check prices yourself: <a href="https://tradeskillmaster.com/forever/us/normal-alliance">TradeSkillMaster Forever</a>, <a href="https://ahledger.com/wow-forever/economy">AH Ledger</a>, <a href="https://timesaver.gg/tools/wow-forever/professions">Timesaver</a>, and Out of Games all publish this house's prices free.</p>
 </section>
 
+</details>
+<details class="trim" id="trim-feedback"><summary>Feedback</summary>
 <section id="feedback">
   <div class="feedback">
     <h2>Feedback</h2>
@@ -838,3 +872,4 @@ applyProfFilter();
 </script>
 </body>
 </html>
+</details>
