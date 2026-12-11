@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>WoW Forever Market Brief: Thu Dec 10, 2026, 10:04 PM CST</title>
+<title>WoW Forever Market Brief: Fri Dec 11, 2026, 6:04 AM CST</title>
 <style>
 :root{
   --bg:#f4efe3; --surface:#fffdf6; --surface2:#ece4d0; --ink:#1c2433; --muted:#5b6577; --line:#d8cdb2;
@@ -22,69 +22,97 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 a{color:var(--alliance2);text-underline-offset:2px}
-button,[role="button"],select,summary{min-height:2.25rem}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+button,[role="button"],select,summary{min-height:2.75rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
-h2{font-size:1.55rem;margin-bottom:6px}
+h2{font-size:1.4rem;margin-bottom:6px}
 h3{font-size:1.05rem}
 .small{font-size:.86rem;color:var(--muted)}
 .src{font-size:.78rem;color:var(--muted);font-style:italic}
-.hero{padding:28px 0 8px}
-.eyebrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:600}
-.pill.blue{background:var(--alliance);color:#fff;border-color:var(--alliance)}
-.pill.count{background:var(--goldbg);border-color:var(--gold);color:var(--ink)}
-@media(prefers-color-scheme:dark){.pill.blue{background:#24466e;color:#eaf2ff}}
-.hero h1{font-size:2.35rem;font-weight:800;max-width:18ch}
+
+/* Edition banner */
+.edition-banner{background:var(--goldbg);border:1.5px solid var(--gold);border-radius:10px;padding:10px 16px;margin:14px 0 0;font-size:.95rem;font-weight:700;text-align:center}
+
+/* Header */
+.hero{padding:10px 0 0}
+.hero h1{font-size:1.35rem;font-weight:800}
 .hero h1 span{color:var(--gold)}
-.byline{font-size:1.05rem;max-width:68ch;margin:12px 0 0;color:var(--ink)}
-.verdict{margin-top:18px;background:var(--alliance);color:#eef4ff;border-radius:14px;padding:18px 20px}
+.byline{font-size:.92rem;max-width:68ch;margin:6px 0 0;color:var(--ink);line-height:1.45}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 8px;text-align:center;box-shadow:var(--shadow)}
+.stat .v{display:block;font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:800;font-size:.95rem;color:var(--alliance2)}
+.stat .v.up{color:var(--up)}
+.stat .k{display:block;font-size:.74rem;color:var(--muted);margin-top:2px;letter-spacing:.02em}
+
+/* Verdict */
+.verdict{margin-top:10px;background:var(--alliance);color:#eef4ff;border-radius:14px;padding:12px 16px}
 @media(prefers-color-scheme:dark){.verdict{background:#1d3352}}
-.verdict h2{color:#fff;font-size:1.15rem;margin-bottom:8px}
-.verdict p{margin:0;font-size:1.02rem;max-width:72ch}
+.verdict h2{color:#fff;font-size:1.05rem;margin-bottom:4px}
+.verdict p{margin:0;font-size:.92rem;line-height:1.42;max-width:72ch}
 .kpis{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .kpi{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:.86rem;font-weight:600;color:#eef4ff}
+
+/* Do this first */
+.dothis{margin-top:10px;background:var(--surface);border:1.5px solid var(--gold);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow)}
+.dothis h2{font-size:1.15rem}
+.dothis .dothis-sub{color:var(--muted);margin:4px 0 0;font-size:.95rem}
+.dothis ol{margin:6px 0 0;padding-left:22px}
+.dothis li{margin:5px 0;font-size:.95rem;line-height:1.45}
 .note-line{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:.95rem;box-shadow:var(--shadow)}
-.recheck{margin-top:12px;background:var(--goldbg);border:1.5px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:.95rem}
-.recheck b{color:var(--gold)}
-.alert{margin-top:14px;background:var(--warnbg);border:1.5px solid var(--warn);border-radius:12px;padding:14px 16px}
-.alert h2{font-size:1.1rem;color:var(--warn)}
-.alert p{margin:6px 0 0;font-size:.96rem}
-.alert h3{margin-top:14px;font-size:.98rem}
-.alert ul{margin:6px 0 0;padding-left:20px}
-.alert li{margin:5px 0;font-size:.95rem}
-.alert-standalone{margin-top:38px}
+
+/* Profession filter (always visible, right after Do this first) */
+.prof-filter{margin-top:14px;background:var(--surface);border:1.5px solid var(--gold);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.prof-filter h2{font-size:1.2rem}
+.prof-filter .prof-sub{color:var(--muted);margin:6px 0 0;font-size:.96rem;max-width:68ch}
+
+/* Collapsed sections */
+.collapse{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.collapse > summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:1.02rem;line-height:1.35}
+.collapse > summary::-webkit-details-marker{display:none}
+.collapse > summary::before{content:"+";flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--goldbg);border:1.5px solid var(--gold);color:var(--gold);font-weight:800;display:inline-flex;align-items:center;justify-content:center;font-size:1.1rem;line-height:1;margin-top:1px}
+.collapse[open ] > summary::before{content:"−"}
+.collapse > summary:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.collapse > summary .sum-sub{font-weight:400;color:var(--muted);font-size:.92rem}
+.collapse-body{padding:2px 18px 20px}
+.collapse-body > p:first-child{margin-top:0}
+.collapse-body p{font-size:.96rem}
+.collapse-body h3{margin-top:16px}
+.sec-intro{color:var(--muted);font-size:.95rem;max-width:72ch}
+
+/* News / alert box */
+.alert{background:var(--warnbg);border:1.5px solid var(--warn);border-radius:12px;padding:16px 18px}
+.alert h3{margin-top:0}
+.alert p{margin:8px 0 0;font-size:.96rem}
 .alert details{margin-top:12px;border-top:1px dashed var(--warn);padding-top:10px}
-.alert summary{cursor:pointer;font-weight:700;color:var(--warn);font-size:.98rem}
+.alert summary{cursor:pointer;font-weight:700;color:var(--warn);font-size:.98rem;min-height:2.75rem;display:flex;align-items:center}
 .alert details p{margin:8px 0 0}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
-.toc a{border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:600;min-height:36px;display:inline-flex;align-items:center}
-.toc a:hover{border-color:var(--gold)}
-section{margin-top:38px}
-.sec-head{border-bottom:2px solid var(--gold);padding-bottom:8px;margin-bottom:16px}
-.sec-head p{margin:4px 0 0;color:var(--muted)}
-.dothis{background:var(--surface);border:1.5px solid var(--gold);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
-.dothis ol{margin:10px 0 0;padding-left:22px}
-.dothis li{margin:7px 0}
-.hm-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:96px;grid-auto-flow:dense;gap:3px;background:#131926;padding:3px;border-radius:10px;border:1px solid #131926}
-@media(max-width:700px){.hm-grid{grid-template-columns:repeat(4,1fr);grid-auto-rows:88px}}
+.alert ul{margin:8px 0 0;padding-left:20px}
+.alert li{margin:5px 0;font-size:.95rem}
+
+/* Heat map */
+.hm-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:88px;grid-auto-flow:dense;gap:3px;background:#131926;padding:3px;border-radius:10px;border:1px solid #131926}
+@media(min-width:641px){.hm-grid{grid-template-columns:repeat(6,1fr);grid-auto-rows:96px}}
 .hm-cell{appearance:none;font-family:inherit;border:none;border-radius:4px;padding:10px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;cursor:pointer;overflow:hidden;color:#fff;min-height:0;width:100%}
 .hm-cell:focus-visible{outline:3px solid var(--gold);outline-offset:-3px;position:relative;z-index:1}
 .hm-cell[aria-pressed="true"]{box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 6px rgba(0,0,0,.5)}
 .hm-cell .n{font-weight:800;text-transform:uppercase;letter-spacing:.03em;line-height:1.12;text-shadow:0 1px 3px rgba(0,0,0,.35);overflow-wrap:anywhere}
 .hm-cell .p{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:800;line-height:1;text-shadow:0 1px 3px rgba(0,0,0,.3)}
 .hm-cell.hm-pale .n,.hm-cell.hm-pale .p{text-shadow:none}
-.hm-xl{grid-column:span 3;grid-row:span 2}
+.hm-xl{grid-column:span 4;grid-row:span 2}
 .hm-lg{grid-column:span 2;grid-row:span 2}
 .hm-md{grid-column:span 2;grid-row:span 1}
 .hm-sm{grid-column:span 1;grid-row:span 1}
-.hm-xl .n{font-size:1.3rem}.hm-xl .p{font-size:2.7rem}
-.hm-lg .n{font-size:1.02rem}.hm-lg .p{font-size:2rem}
+.hm-xl .n{font-size:1.15rem}.hm-xl .p{font-size:2.2rem}
+.hm-lg .n{font-size:.92rem}.hm-lg .p{font-size:1.7rem}
 .hm-md .n{font-size:.86rem}.hm-md .p{font-size:1.4rem}
-.hm-sm .n{font-size:.68rem}.hm-sm .p{font-size:1.02rem}
-@media(max-width:700px){.hm-xl{grid-column:span 4}.hm-xl .n{font-size:1.1rem}.hm-xl .p{font-size:2.2rem}.hm-lg .n{font-size:.92rem}.hm-lg .p{font-size:1.7rem}.hm-sm .n{font-size:.62rem}.hm-sm .p{font-size:.95rem}}
+.hm-sm .n{font-size:.62rem}.hm-sm .p{font-size:.95rem}
+@media(min-width:641px){.hm-xl{grid-column:span 3}.hm-xl .n{font-size:1.3rem}.hm-xl .p{font-size:2.7rem}.hm-lg .n{font-size:1.02rem}.hm-lg .p{font-size:2rem}.hm-sm .n{font-size:.68rem}.hm-sm .p{font-size:1.02rem}}
 .hm-detail{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--flat);border-radius:10px;padding:14px 16px;box-shadow:var(--shadow)}
 .hm-detail-head{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;justify-content:space-between}
 .hm-detail-name{font-weight:800;font-size:1.05rem}
@@ -95,18 +123,17 @@ section{margin-top:38px}
 .hm-scale-labels{display:flex;justify-content:space-between;gap:8px;font-family:ui-monospace,"SF Mono",Consolas,monospace;font-size:.76rem;font-weight:700;color:var(--muted);margin-top:5px}
 .hm-scale-labels span:nth-child(3){text-align:center}
 .hm-scale-labels span:last-child{text-align:right}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
+
+/* Cards and grids */
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
 .card h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
-.price{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:600;white-space:nowrap;color:var(--gold);font-size:.95rem}
 .card p{margin:8px 0 0;font-size:.96rem}
 .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:3px 8px;margin-bottom:8px}
 .tag.buy{background:var(--upbg);color:var(--up)} .tag.sell{background:var(--goldbg);color:var(--gold)}
 .tag.hold{background:#e3e9f5;color:var(--alliance)} @media(prefers-color-scheme:dark){.tag.hold{background:#24334d;color:#a8cbf0}}
 .tag.avoid{background:var(--downbg);color:var(--down)}
 .tag.watch{background:var(--surface2);color:var(--muted)}
-.delta{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:600}
 .up{color:var(--up)} .down{color:var(--down)}
 .callmeta{display:flex;flex-wrap:wrap;gap:5px 16px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:.83rem;color:var(--muted)}
 .callmeta b{color:var(--ink)}
@@ -115,23 +142,21 @@ section{margin-top:38px}
 .timing{background:var(--goldbg);border-radius:8px;padding:10px 12px;font-size:.92rem}
 .graded-badge{display:inline-block;font-size:.8rem;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-top:8px;color:var(--ink)}
 .new-badge{display:inline-block;font-size:.8rem;font-weight:700;background:var(--upbg);border:1px solid var(--up);border-radius:999px;padding:3px 10px;margin-top:8px;color:var(--up)}
-.calls-group{margin-top:28px}
-.calls-group-head{font-size:1.32rem;border-bottom:2px solid var(--gold);padding-bottom:6px}
+.calls-group{margin-top:24px}
+.calls-group:first-child{margin-top:4px}
+.calls-group-head{font-size:1.25rem;border-bottom:2px solid var(--gold);padding-bottom:6px}
 .calls-group-sub{color:var(--muted);margin:6px 0 14px;font-size:.95rem;max-width:72ch}
-.bars{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
-.bar-row{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;padding:6px 0;font-size:.92rem}
-@media(max-width:560px){.bar-row{grid-template-columns:104px 1fr 56px;font-size:.85rem}}
-.track{height:16px;background:var(--surface2);border-radius:5px;overflow:hidden}
-.fill{height:100%;border-radius:5px}
-.fill.gold{background:#c99a1b}.fill.blue{background:var(--alliance2)}
-.bar-val{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:600;text-align:right}
+.prof-badges{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
+.prof-badge{font-size:.70rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--muted)}
+.prof-badge.on{background:var(--alliance);color:#fff;border-color:var(--alliance)}
+@media(prefers-color-scheme:dark){.prof-badge.on{background:#24466e;color:#eaf2ff}}
+
+/* Info boxes, lanes, basket */
 .info{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.info + .info{margin-top:12px}
 .info ul{margin:8px 0 0;padding-left:20px} .info li{margin:5px 0;font-size:.95rem}
 .info p{font-size:.95rem}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:760px){.duo{grid-template-columns:1fr}}
-.lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-@media(max-width:820px){.lanes{grid-template-columns:1fr}}
+.lanes{display:grid;grid-template-columns:1fr;gap:12px}
 .lane{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
 .lane h3{margin-bottom:6px}
 .lane ul{margin:6px 0 0;padding-left:19px}.lane li{margin:5px 0;font-size:.94rem}
@@ -147,16 +172,34 @@ section{margin-top:38px}
 .tranche-head:first-child{margin-top:0}
 .tranche-head span{font-weight:600;font-size:.86rem;color:var(--muted)}
 .basket-row .box{display:inline-block;width:15px;height:15px;border:2px solid var(--gold);border-radius:4px;margin-right:9px;vertical-align:-2px;background:var(--surface)}
+.raid-plan{margin:0;background:var(--goldbg);border:1px solid var(--gold);border-radius:10px;padding:12px 16px;font-size:.95rem}
+
+/* Scorecard */
 .score-headline{font-size:1.15rem;font-weight:800}
 .score-flat{font-size:.92rem;color:var(--muted)}
+
+/* Chart */
 .chart-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
 .chart-box svg{width:100%;height:auto;display:block}
 .chart-note{margin:10px 0 0;font-size:.93rem}
+
+/* Dates */
 .dates{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .dates li{padding:9px 2px;border-bottom:1px solid var(--line);font-size:.95rem}
 .dates li:last-child{border-bottom:none}
 .dates .d{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:700;color:var(--gold);white-space:nowrap;margin-right:10px}
 @media(max-width:560px){.dates .d{white-space:normal}}
+
+/* Bars */
+.bars{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.bar-row{display:grid;grid-template-columns:104px 1fr 56px;gap:10px;align-items:center;padding:6px 0;font-size:.85rem}
+@media(min-width:561px){.bar-row{grid-template-columns:150px 1fr 64px;font-size:.92rem}}
+.track{height:16px;background:var(--surface2);border-radius:5px;overflow:hidden}
+.fill{height:100%;border-radius:5px}
+.fill.gold{background:#c99a1b}.fill.blue{background:var(--alliance2)}
+.bar-val{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-weight:600;text-align:right}
+
+/* Lists */
 .plain-list{margin:0;padding-left:20px}
 .plain-list li{margin:6px 0;font-size:.96rem}
 .dec10-note{background:var(--surface);border:1.5px solid var(--gold);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
@@ -172,9 +215,8 @@ section{margin-top:38px}
 .fb-btn:hover{background:#ffdf8a}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
 .meta-age{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;background:var(--goldbg);color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:2px 9px;margin:0 6px 4px 0;vertical-align:middle}
-.prof-panel{background:var(--surface);border:1.5px solid var(--gold);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
-.prof-panel h2{font-size:1.35rem}
-.prof-panel .prof-sub{color:var(--muted);margin:6px 0 0;font-size:.96rem;max-width:68ch}
+
+/* Profession filter */
 .prof-groups{display:grid;gap:14px;margin-top:16px}
 .prof-group-label{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:7px}
 .prof-chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -187,70 +229,78 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
 .prof-status strong{color:var(--alliance2)}
 .prof-clear,.prof-general-btn{font-family:inherit;font-weight:700;font-size:.88rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:38px}
 .prof-general-btn[aria-pressed="true"]{background:var(--goldbg);border-color:var(--gold);color:var(--ink)}
-.prof-badges{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
-.prof-badge{font-size:.70rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--muted)}
-.prof-badge.on{background:var(--alliance);color:#fff;border-color:var(--alliance)}
-@media(prefers-color-scheme:dark){.prof-badge.on{background:#24466e;color:#eaf2ff}}
-.edition-banner{background:var(--goldbg);border:1.5px solid var(--gold);border-radius:10px;padding:10px 16px;margin:14px 0 0;font-size:.95rem;font-weight:700;text-align:center}
-.raid-plan{margin:0;background:var(--goldbg);border:1px solid var(--gold);border-radius:10px;padding:12px 16px;font-size:.95rem}
 [data-filter-hidden]{display:none !important}
 .prof-empty{border:1.5px dashed var(--line);border-radius:12px;padding:16px;background:var(--surface2);font-size:.95rem;color:var(--muted);margin-top:10px}
 .prof-empty strong{color:var(--ink)}
 
-  details.trim{margin:0 0 14px;border:1px solid #d8c690;border-radius:10px;background:#fffdf4}
-  details.trim>summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:1.05rem;color:#3a2c07;list-style:none}
-  details.trim>summary::-webkit-details-marker{display:none}
-  details.trim>summary::before{content:"\25B8  "}
-  details.trim[open]>summary::before{content:"\25BE  "}
-  details.trim>section{border-top:1px solid #e7dcbc}
+/* Narrow screens: same top, tighter still */
+@media (max-width:640px){
+  .hero{padding-top:8px}
+  .hero h1{font-size:1.2rem}
+  .byline{font-size:.85rem;line-height:1.4}
+  .stats{grid-template-columns:repeat(5,1fr);gap:4px}
+  .stat{padding:6px 4px}
+  .stat .v{font-size:.78rem}
+  .stat .k{font-size:.62rem}
+  .verdict{padding:10px 14px}
+  .verdict h2{font-size:1rem}
+  .verdict p{font-size:.88rem;line-height:1.4}
+  .dothis{padding:10px 14px}
+  .dothis h2{font-size:1.1rem}
+  .dothis li{font-size:.92rem;line-height:1.4}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat .v{font-size:.85rem}
+  .stat .k{font-size:.68rem}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<div class="edition-banner" role="note">This is the Thu Dec 10, 2026, 10:04 PM CST edition. If a newer edition exists, this copy is out of date.</div>
+<div class="edition-banner" role="note">This is the Fri Dec 11, 2026, 6:04 AM CST edition. If a newer edition exists, this copy is out of date.</div>
 
 <header class="hero">
-  <div class="eyebrow">
-    <span class="pill blue">Normal Alliance · US</span>
-    <span class="pill">Thursday, December 10, 2026</span>
-    <span class="pill">Edition as of Thu Dec 10, 2026, 10:04 PM CST</span>
-  </div>
-  <h1>WoW Forever <span>Market Brief</span></h1>
+  <h1>WoW Forever <span>Market Brief</span> · Normal Alliance US · Fri Dec 11, 2026, 6:04 AM CST</h1>
   <p class="byline">By Mai, Izaak's assistant. A market brief for the Normal Alliance US auction house in WoW Forever, refreshed six times a day from TradeSkillMaster and AH Ledger scans.</p>
 
-  Listed value for Normal Alliance US is 850,209g on the newest AH Ledger economy crawl (crawled Dec 10, 2026, about 10:04 PM CST), across 308,408 auctions; AH Ledger medians shift between crawls as scan windows change. It is raid day two: Herb +22.3%, Potions +36.8% and Elixirs +36.9% lead, while Leather reagents slid further to -45.0% and Enchanting reagents held at -47.0%, and no call is built on either slide. The sell gathered herbs call stands, and both open graded calls were graded Flat on Dec 10, 2026 and continue open. No call opened, closed, or flipped this run, and no grading was done this run. Prices are listing medians from player scans, not confirmed sales.
+  <div class="stats" aria-label="Key figures for Normal Alliance US">
+    <div class="stat"><span class="v">860,443g</span><span class="k">Listed value</span></div>
+    <div class="stat"><span class="v">274,138</span><span class="k">Auctions</span></div>
+    <div class="stat"><span class="v up"> +21.9%</span><span class="k">Herb</span></div>
+    <div class="stat"><span class="v up">+39.7%</span><span class="k">Potions</span></div>
+    <div class="stat"><span class="v up">+38.7%</span><span class="k">Elixirs</span></div>
+  </div>
+
+  <div class="verdict">
+    <h2>Today's verdict</h2>
+    <p>Listed value for Normal Alliance US is 860,443g on the newest AH Ledger economy crawl (crawled Dec 11, 2026, about 6:04 AM CST), down from 893,297g at the previous crawl on a different scan window, across 274,138 auctions; AH Ledger medians shift between crawls as scan windows change. It is raid day three: Herb +21.9%, Potions +38.9% and Elixirs +39.9% lead. The three extreme tiles from the Dec 10, 2:04 AM run normalized and kept sliding (Leather reagents -27.7%, Enchanting reagents -28.3%, Explosives and Devices -11.2%), confirming they were likely thin-data distortions, and no call is built on either slide. The sell gathered herbs call stands, and both open graded calls were graded Flat on Dec 11, 2026 and continue open. No call opened, closed, or flipped this run. Prices are listing medians from player scans, not confirmed sales.</p>
     <div class="kpis" aria-label="Key figures for Normal Alliance US">
-      <span class="kpi">Listed value 850,209g</span>
-      <span class="kpi">Auctions 308,408</span>
-      <span class="kpi">Herb +22.3%</span>
-      <span class="kpi">Potions +36.8%</span>
+      <span class="kpi">Listed value 860,443g</span>
+      <span class="kpi">Auctions 274,138</span>
+      <span class="kpi">Herb +21.9%</span>
+      <span class="kpi">Potions +38.9%</span>
     </div>
   </div>
-
-  <p class="note-line">Now in effect: AH Ledger's free tier 30 day history cap is now in effect as of Dec 10, 2026. This run's reads were complete with no thinning observed yet, and longer-history comparisons may still shift or drop in coming runs. Full note before Sources, below.</p>
-
 </header>
 
-<nav class="toc" aria-label="Sections">
-  <a href="#do-this">Do this first</a><a href="#my-professions">Your professions</a><a href="#heatmap">Heat map</a><a href="#buy">Calls</a><a href="#budget">Budget lanes</a><a href="#raid-basket">Raid basket</a><a href="#scorecard">Scorecard</a><a href="#chart">Chart</a><a href="#context">Market context</a><a href="#professions">Profession costs</a><a href="#timeline">Key dates</a><a href="#watchouts">Watch-outs</a><a href="#sources">Sources</a><a href="#feedback">Feedback</a>
-</nav>
+<p class="note-line">Now in effect: AH Ledger's free tier 30 day history cap is now in effect as of Dec 10, 2026. This run's reads were complete with no thinning observed yet, and longer-history comparisons may still shift or drop in coming runs. Full note before Sources, below.</p>
 
-<section id="do-this">
-  <div class="sec-head"><h2>Do this first</h2><p>Six short steps, in order. The cards further down are the detail behind each one.</p></div>
-  <div class="dothis">
-    <ol>
-      <li><strong>Sell the herbs you gather.</strong> Herbs are the strongest sustained move in the house (see the graded sell call below).</li>
-      <li><strong>Sell the potions and elixirs you already hold.</strong> Potions +36.8% and Elixirs +36.9% are strong on raid day two; list what you hold or have crafted, and do not buy to resell.</li>
-      <li><strong>There is no open small buy left.</strong> The Bags small buy closed by invalidation at the 2:04 AM run when its tile printed +31.5%; the tile has since fallen back to -6.9% and the call stays closed, so the under 10g lane holds no open small buys.</li>
-      <li><strong>Do not start the raid basket launch build now.</strong> The Dec 7 and Dec 9 tranches were the launch build and are closed for new buying; if you already built them, hold or list what you have. The Dec 15 restock (Tue Dec 15, up to 10g) is conditional on raid demand still holding.</li>
-      <li><strong>Do not chase spike tiles.</strong> Blindweed +119.5 percent, Swiftthistle +119.2 percent, and Dreamfoil +113.0 percent are thin drill-down moves; the three extreme tiles from the 2:04 AM run normalized and kept sliding, confirming they were likely thin-data distortions; none of these is a buy signal.</li>
-      <li><strong>Protect the training and riding fund.</strong> No call on this page may use it.</li>
-    </ol>
-  </div>
+<section class="dothis" aria-label="Do this first">
+  <h2>Do this first</h2>
+  <p class="dothis-sub">Six short steps, in order. The cards further down are the detail behind each one.</p>
+  <ol>
+    <li><strong>Sell the herbs you gather.</strong> Herbs are the strongest sustained move in the house (see the graded sell call below).</li>
+    <li><strong>Sell the potions and elixirs you already hold.</strong> Potions +38.9% and Elixirs +39.9% are strong on raid day three; list what you hold or have crafted, and do not buy to resell.</li>
+    <li><strong>There is no open small buy left.</strong> The Bags small buy closed by invalidation at the Dec 10, 2:04 AM run when its tile printed +31.5%; the tile has since fallen back to -7.9% and the call stays closed, so the under 10g lane holds no open small buys.</li>
+    <li><strong>Do not start the raid basket launch build now.</strong> The Dec 7 and Dec 9 tranches were the launch build and are closed for new buying; if you already built them, hold or list what you have. The Dec 15 restock (Tue Dec 15, up to 10g) is conditional on raid demand still holding.</li>
+    <li><strong>Do not chase spike tiles.</strong> Grave Moss +283.9 percent, Blindweed +123.5 percent, Swiftthistle +117.6 percent, and Dreamfoil +115.9 percent are thin drill-down moves; the three extreme tiles from the Dec 10, 2:04 AM run normalized and kept sliding, confirming they were likely thin-data distortions; none of these is a buy signal.</li>
+    <li><strong>Protect the training and riding fund.</strong> No call on this page may use it.</li>
+  </ol>
 </section>
 
-<section id="my-professions" class="prof-panel" aria-label="Filter by your professions">
+<section id="my-professions" class="prof-filter" aria-label="Filter by your professions">
   <h2>Your professions: filter the brief</h2>
   <p class="prof-sub">Tap the professions you actually run. The call cards, heat map tiles, raid basket rows, and profession cost rows narrow to just those. Tap again to remove one, or use Show everything to reset. Your picks stay in this tab only. The verdict, budget lanes, scorecard, warnings, and feedback always stay visible, whatever you pick.</p>
   <div class="prof-groups">
@@ -290,398 +340,410 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
   <p class="small" style="margin:12px 0 0">General items are the ones not tied to one profession, like the Elemental and Other reagents tiles. They are hidden while a filter is on, unless you turn on "Show general items too".</p>
 </section>
 
-<details class="trim" id="trim-hotfixes"><summary>Latest official news: Dec 10, 2026 raid adjustments, now live</summary>
-<section id="hotfixes" aria-label="Latest official hotfixes">
-  <div class="alert alert-standalone" role="note">
-    <h2>Latest official news: Dec 10, 2026 raid adjustments, now live</h2>
-    <p>Blizzard posted official WoW Forever Raid Adjustments on Dec 10, 2026 (forum post Dec 10, 11:20 PM UTC), now live: Barrow Deeps and Hyjal Summit trash melee damage reduced 25 percent, and many early boss health pools cut about 20 percent (Chillhowl, Elder Tangleclaw, Well of Sorrow, Bandalar, Ancient of Decay, and others), with several boss damage abilities reduced. Economy read: easier early bosses mean more groups progressing and more raid nights, which supports the Potions (+36.8 percent) and Elixirs (+36.9 percent) strength already showing; no deposit, bag, or profession cost change in these adjustments. The deposit stays at the 1 copper minimum and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), with first NA weekly reset Tue Dec 15, 2026.</p>
-    <details>
-      <summary>Full hotfix detail</summary>
-      <p>The Dec 10, 2026 raid adjustments above are the newest official news (checked Dec 10, 2026, about 10:04 PM CST). The Dec 9, 2026 official hotfixes stand below them. World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now affect players in all capital cities and no longer in the listed starting zones. Darkmoon Faire Decks are now operational. An Enchanting fix: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant +5 Defense as stated.</p>
-          <p>Dec 10, 2026 client hotfixes are reported via Raidbots data; Blizzard has posted no notes for them. In that data: Tier 1 sets gain a second 4-piece bonus, the Onyxia enrage timer is now 12 minutes, and the pet auto attack reduction is eased to 17 percent. No deposit, bag, or profession cost change appears in any of these.</p>
-          <p>No deposit, bag, or profession cost change in the Dec 9 notes; the Dec 8 Craftsman's Writs changes stand. The deposit stays at the 1 copper minimum, live, and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central): Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA reset Tue Dec 15, 2026.</p>
-          <p>The Dec 8 Craftsman's Writs changes remain the latest economy change. Dec 8, 2026 hotfixes: Craftsman's Writs are now one-time completion quests (were daily). Reputation gains rose: Journeyman writs give 175 reputation (was 75) and up to 1 gold (was 50 silver); Expert writs give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold), now requiring level 20; Artisan writs give 300 reputation (was 200) and up to 6 gold (was 2 gold), now requiring level 35. The crafting cost of many reputation recipes was significantly reduced. Writs are slightly more common than before.</p>
-          <p>Two new one-time quests: "You're Hired!" asks for 3 additional stocked Waylaid Crates and grants 3,000 reputation, 25 Merchant's Favor, and a Sealed Journeyman Writ; "Special Deliveries" asks for 3 fulfilled Craftsman's Writs and grants 4,000 reputation, 30 Merchant's Favor, and a choice of a sealed writ. A bug that made stocking Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores grant a lower tier crate was fixed.</p>
-          <p>New this week, reported Dec 10, 2026: the weekly In Demand gold quest is now Blackrock Legal Records (items from the final bosses of Upper Blackrock Spire, Lower Blackrock Spire, and Blackrock Depths, chance at 100 gold, from Pix Xizzix in Booty Bay).</p>
-          <p>Practical read: stocked Waylaid Crates and writ items just gained a one-time demand bump, and reputation recipe crafting got cheaper; writs are no longer a daily repeatable gold source.</p>
-          <p>Dec 7, 2026 hotfixes stand: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires presence at the encounter, so cleared Dire Maul instances can no longer be sold for those rewards. Hidden off-screen Hunter and Priest talents were removed with points refunded, and the Dec 4 class tuning is live. This one is economy relevant: a paid shortcut to Tribute loot is closed.</p>
-          <p>Verified Dec 7: the vendor price cut is verified. Six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</p>
-          <p>Wowhead reports NA maintenance extended on Dec 8, 2026.</p>
-          <p>Datamined, unverified by official notes: a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, which makes Nature Resistance gear matter more for the Dec 9 raids.</p>
-          <p>The Dec 4 and Dec 7 pre-raid class tuning stands. The official Dec 3 hotfix also stands: Dire Maul Tribute buffs no longer persist through death.</p>
-          <h3>Standing economy items</h3>
-          <ul>
-            <li><strong>Nov 19:</strong> Motes of Unstable Magic are soulbound. Do not buy them; they cannot be traded or listed.</li>
-            <li><strong>Nov 20:</strong> dungeon resets capped at 5 per hour (was 10).</li>
-            <li><strong>Nov 25:</strong> Revelation enchant nerfed; Rogue poisons and Blinding Powder are temporarily bind on pickup. Do not buy them to resell.</li>
-            <li><strong>Dec 1:</strong> Stamina gives more health, and bandages, food, and potions restore 25 percent more. That supports consumable demand into the Dec 9 raids.</li>
-          </ul>
-    </details>
-  </div>
-</section>
-
-</details>
-<details class="trim" id="trim-heatmap"><summary>Heat map: what is moving on your house</summary>
-<section id="heatmap">
-  <div class="sec-head"><h2>Heat map: what is moving on your house</h2>
-  <p>Category tiles from TradeSkillMaster for Normal Alliance US, read live Dec 10, 2026, about 10:05 PM CST (Forever and [US] Normal - Alliance verified). A tile is the summary box for a whole category; the percentages rest on about three weeks of Forever history. A tile move is not an item price. Item drill-downs for Herb and Cloth were read this run; Flasks and Phials was not visible as a tile this run, so no current figure is carried for it; Elemental is +5.9 percent this run; the remaining categories carry no new drill-down. The three extreme tiles from the 2:04 AM run normalized in the morning and kept sliding (Leather reagents now -42.3%, Enchanting reagents now -47.0%, Explosives and Devices now -24.5%), confirming they were likely thin-data distortions, not confirmed item prices, and no buy or sell call is built on them.</p></div>
-  <div class="hm-grid" id="hmGrid" role="group" aria-label="Market heat map. Tiles are sized and coloured by how much each category moved. Activate a tile to see its detail."></div>
-  <div class="hm-detail" id="hmDetail" aria-live="polite">
-    <div class="hm-detail-head"><span class="hm-detail-name" id="hmDetailName">Tap a tile for its drill-down</span><span class="hm-detail-pct" id="hmDetailPct"></span></div>
-    <p class="hm-detail-note" id="hmDetailNote">Tile size follows the size of the move and colour follows the scale below: deep green is rising hard, deep red is falling hard, pale tiles are small moves, and grey is flat. A drill-down is the item list inside one category.</p>
-  </div>
-  <div class="hm-scale" aria-hidden="true"><div class="hm-scale-bar"></div><div class="hm-scale-labels"><span>-60%</span><span>-10%</span><span>0%</span><span>+10%</span><span>+60%</span></div></div>
-  <p style="margin-top:14px">Biggest movers, in plain text: Elixirs rose 36.9 percent, the largest ordinary tile gain; Potions rose 36.8 percent and Herb reagents rose 22.3 percent on raid day two; Food and Drink rose 11.6 percent. Enchanting reagents fell 47.0 percent, the largest tile drop, Leather reagents fell 45.0 percent, Explosives and Devices fell 26.0 percent, and Bags fell to -9.0 percent (the tile that closed the small Bags buy at the 2:04 AM run when it printed +31.5%). Flasks and Phials was not a top-level tile this run; it appeared only in the Consumables drill-down at +8.0 percent.</p>
-</section>
-
-</details>
-<details class="trim" id="trim-buy"><summary>Calls for Normal Alliance US</summary>
-<section id="buy">
-  <div class="sec-head"><h2>Calls for Normal Alliance US</h2>
-  <p>The calls are split into <strong>Open now</strong>, <strong>Closed calls</strong>, and <strong>Ongoing guidance, not a call</strong>. A "print" means one recorded price reading for an item. Prices are listing medians from player scans, not confirmed sales. Every open card carries its basis, a benchmark or price line, a size, confidence, risk, horizon, invalidation, and a timing line.</p></div>
-
-  <div class="calls-group" id="open-now">
-    <h3 class="calls-group-head">Open now</h3>
-    <p class="calls-group-sub">Still live in this edition: one sell, one hold, and watches. No call opens, closes, or flips this run. Two graded calls are Graded Flat on Dec 10, 2026 and continue open. Buy Bags, small, stays in Closed calls (closed by invalidation at the 2:04 AM run). The watches are labelled as watches, not calls.</p>
-    <div class="grid">
-    <article class="card" data-profs="herbalism alchemy"><span class="tag sell">Sell · Open</span><h3>Sell gathered herbs into strength</h3>
-      <p class="graded-badge">Graded Flat on Dec 10, 2026, continues open.</p>
-      <p><strong>Basis:</strong> the Herb category tile is +22.3% this run and the AH Ledger gold meta, Dec 8, 2026 edition, has Herbs +25% rising as this house's rising gather group. Drill-down highlights (from this run): Blindweed +119.5%, Swiftthistle +119.2%, Dreamfoil +113.0%, Wildvine +67.6%, Liferoot +67.2%, Khadgar's Whisker +56.7%, Purple Lotus +41.4%, Icecap +29.3%. The spikes are watch only, no chase without a verified item price.</p>
-      <p><strong>Rule:</strong> sell what you gather or already hold. Do not buy herbs to resell; the spikes are thin and fade fast.</p>
-      <p><strong>Price:</strong> sell at the current listing median for each herb you list. <strong>Size:</strong> no gold outlay; this is a sell, not a buy.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-      <div class="callmeta"><span><b>Confidence</b> <span class="conf">3/5</span></span><span><b>Risk</b> <span class="risk-low">Low</span></span><span><b>Horizon</b> While the tile stays positive, into raid week</span><span><b>Invalidated if</b> the Herb tile turns negative for two straight runs, or the next gold meta drops herbs as the rising group.</span></div>
-    </article>
-
-    <article class="card" data-profs="skinning herbalism mining"><span class="tag hold">Hold · Open</span><h3>Hold low-level Scarce materials, at low prices only</h3>
-      <p class="graded-badge">Graded Flat on Dec 10, 2026, continues open.</p>
-      <p><strong>The rule you can check today:</strong> low means at or under the last verified prints: Pristine Leather 4s (Nov 30, 2026), Frilled Lichen 42s (from the Dec 9, 2026, 6:04 AM item page read), Pyrite 2s (Nov 30, 2026), Deviate Scale 1s (Nov 30, 2026). No new verified prints for these items were read this run, so the prints above stand unchanged. Above those prints, do not add.</p>
-      <p><strong>Ceiling check:</strong> Mister Graphed is a vendor who sells this tier of materials at fixed prices, and his 5g ceiling caps what they can ever be worth; never pay near it. Any drill-down tile moves are tile moves, not prices, and change nothing. The Frilled Lichen item page was re-read Dec 9, 2026: Market 42s in the top summary and Auction Stats Market Value 42s on the same page, trend up 51.02 percent, Min Buyout 43s, Historical 30s. The other prints stand from Nov 30, 2026.</p>
-      <p><strong>Size:</strong> hold what you have; any adding stays under the prints above.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-      <div class="callmeta"><span><b>Confidence</b> <span class="conf">3/5</span></span><span><b>Risk</b> <span class="risk-high">High</span></span><span><b>Horizon</b> Dec to Jan</span><span><b>Invalidated if</b> verified item prints rise through the ceiling check or Blizzard changes the vendor prices.</span></div>
-    </article>
-
-    <article class="card" data-profs="tailoring"><span class="tag watch">Watch · Not a call</span><h3>Watch Runecloth</h3>
-      <p>Two points only: the Cloth category tile is -0.4% this run (it was +0.4% at the 2:04 PM run, so the tile slipped slightly negative), and Runecloth the item is still negative (-5.6% drill-down this run), so there is no buy call. Detail lives in the heat map drill-down above.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-      <div class="callmeta"><span><b>Confidence</b> <span class="conf">2/5</span></span><span><b>Risk</b> <span class="risk-high">High if chased</span></span></div>
-    </article>
-
-    <article class="card" data-profs="herbalism"><span class="tag watch">Watch · Not a call</span><h3>Watch low-level herb spikes</h3>
-      <p>Blindweed +119.5%, Swiftthistle +119.2%, Dreamfoil +113.0%, Wildvine +67.6%, Liferoot +67.2%, Khadgar's Whisker +56.7%, Purple Lotus +41.4%, Icecap +29.3% in the Herb drill-down this run. No chase without a verified item price; these spikes are thin and fade fast.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-    </article>
-
-    <article class="card" data-profs="engineering"><span class="tag watch">Watch · Not a call</span><h3>Watch Explosives and Devices</h3>
-      <p>The tile normalized in the morning and kept sliding to -24.5% this run, after printing an extreme +131.1% at the 2:04 AM run, confirming that print was likely a thin-data distortion. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-    </article>
-
-    <article class="card"><span class="tag watch">Watch · Not a call</span><h3>Watch the Elemental spikes</h3>
-      <p>The Elemental category tile is +5.9% this run, and no item drill-down was read. No chase without a verified item price.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-    </article>
-
-    <article class="card" data-profs="blacksmithing"><span class="tag watch">Watch · Not a call</span><h3>Watch Krol'dok Warplate</h3>
-      <p>Krol'dok Warplate is a new-in-Forever BoE plate set (the Krol'dok Battlegear set, 5 pieces) dropping in Krol'dok Stronghold. Known pieces: Gauntlets (level 40, 300 Armor, +9 Stamina, Equip: +1% chance to Parry), Pauldrons, and Legplates (level 41, 429 Armor, +8 Strength, +19 Stamina, Equip: +8 Defense). Why it is watched: on Dec 1, 2026, one player (Lectured) sold four pieces within an hour on his own house, Gauntlets at 7g 20s each (x2) and Pauldrons at 22g 39s each (x2), about 59g 18s total. Those are one player's sales on his house, not prints for this market. US Normal Alliance print: no verified print from TSM or AH Ledger yet. TSM site search on Dec 10, 2026 found no Krol'dok Warplate pieces at all on Normal Alliance US (searches for the set name and for Gauntlets, Pauldrons, and Legplates returned no item results), so there is still no US print yet. Saddlebag Exchange's Alliance Normal statistics (checked Dec 10, 2026) showed Gauntlets at a 2g 46s 99c minimum buyout, 25 listed, about 17 sold a day; that feed is not the TSM or AH Ledger US read this page normally uses, so the US print stays unverified. Cross-market color, other houses only: Gauntlets about 5g 40s market on US PvP Horde (HordeLedger, Nov 30, 2026); Pauldrons about 15g 3s market on US PvP Horde and 19g 99s true value on US RP Alliance (AHPrice). If you loot a piece, this watch tracks what it might fetch. Prices are listing readings, not confirmed sales.</p>
-      <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
-    </article>
+<details class="collapse" id="hotfixes">
+  <summary><span>Latest official news: Dec 10, 2026 hotfixes, raid adjustments included <span class="sum-sub">: Barrow Deeps and Hyjal Summit trash melee damage down 25 percent, many early boss health pools cut about 20 percent.</span></span></summary>
+  <div class="collapse-body">
+    <div class="alert" role="note">
+      <p>No new economy-relevant hotfix has landed since the Dec 10, 2026 raid adjustments. Blizzard's official WoW Forever Raid Adjustments of Dec 10, 2026 (forum post Dec 10, 11:20 PM UTC) remain the newest official news, now live: Barrow Deeps and Hyjal Summit trash melee damage reduced 25 percent, and many early boss health pools cut about 20 percent (Chillhowl, Elder Tangleclaw, Well of Sorrow, Bandalar, Ancient of Decay, and others), with several boss damage abilities reduced. The official Dec 10, 2026 hotfixes page now covers those raid adjustments plus Hunter trap fixes and Warsong Gulch flag capture honor raised to 180. Economy read: easier early bosses mean more groups progressing and more raid nights, which supports the Potions (+39.7 percent) and Elixirs (+38.7 percent) strength already showing; no deposit, bag, or profession cost change in any of these. The deposit stays at the 1 copper minimum and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), with first NA weekly reset Tue Dec 15, 2026.</p>
+      <p>New gold-farm coverage, not a call: Vi.ki (Dec 10, 2026, normal PvE ruleset, add-on prices, not timed runs) puts Thorium in Eastern Plaguelands at about 79g an hour at a 0.68 sell rate and Gromsblood in Felwood at about 59g an hour, leading its post-raid farm list.</p>
+      <details>
+        <summary>Full hotfix detail</summary>
+        <p>The Dec 10, 2026 raid adjustments above are the newest official news (checked Dec 11, 2026, about 6:04 AM CST), and the official Dec 10, 2026 hotfixes page now covers them alongside Hunter trap fixes and Warsong Gulch flag capture honor raised to 180. The Dec 9, 2026 official hotfixes stand below them. World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now affect players in all capital cities and no longer in the listed starting zones. Darkmoon Faire Decks are now operational. An Enchanting fix: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant +5 Defense as stated.</p>
+        <p>Dec 10, 2026 client hotfixes are reported via Raidbots data; Blizzard has posted no notes for them. In that data: Tier 1 sets gain a second 4-piece bonus, the Onyxia enrage timer is now 12 minutes, and the pet auto attack reduction is eased to 17 percent. No deposit, bag, or profession cost change appears in any of these.</p>
+        <p>No deposit, bag, or profession cost change in the Dec 9 notes; the Dec 8 Craftsman's Writs changes stand. The deposit stays at the 1 copper minimum, live, and the deposit watch stays closed. Raids opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central): Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA reset Tue Dec 15, 2026.</p>
+        <p>The Dec 8 Craftsman's Writs changes remain the latest economy change. Dec 8, 2026 hotfixes: Craftsman's Writs are now one-time completion quests (were daily). Reputation gains rose: Journeyman writs give 175 reputation (was 75) and up to 1 gold (was 50 silver); Expert writs give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold), now requiring level 20; Artisan writs give 300 reputation (was 200) and up to 6 gold (was 2 gold), now requiring level 35. The crafting cost of many reputation recipes was significantly reduced. Writs are slightly more common than before.</p>
+        <p>Two new one-time quests: "You're Hired!" asks for 3 additional stocked Waylaid Crates and grants 3,000 reputation, 25 Merchant's Favor, and a Sealed Journeyman Writ; "Special Deliveries" asks for 3 fulfilled Craftsman's Writs and grants 4,000 reputation, 30 Merchant's Favor, and a choice of a sealed writ. A bug that made stocking Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores grant a lower tier crate was fixed.</p>
+        <p>New this week, reported Dec 10, 2026: the weekly In Demand gold quest is now Blackrock Legal Records (items from the final bosses of Upper Blackrock Spire, Lower Blackrock Spire, and Blackrock Depths, chance at 100 gold, from Pix Xizzix in Booty Bay).</p>
+        <p>Practical read: stocked Waylaid Crates and writ items just gained a one-time demand bump, and reputation recipe crafting got cheaper; writs are no longer a daily repeatable gold source.</p>
+        <p>Dec 7, 2026 hotfixes stand: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires presence at the encounter, so cleared Dire Maul instances can no longer be sold for those rewards. Hidden off-screen Hunter and Priest talents were removed with points refunded, and the Dec 4 class tuning is live. This one is economy relevant: a paid shortcut to Tribute loot is closed.</p>
+        <p>Verified Dec 7: the vendor price cut is verified. Six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</p>
+        <p>Wowhead reports NA maintenance extended on Dec 8, 2026.</p>
+        <p>Datamined, unverified by official notes: a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, which makes Nature Resistance gear matter more for the Dec 9 raids.</p>
+        <p>The Dec 4 and Dec 7 pre-raid class tuning stands. The official Dec 3 hotfix also stands: Dire Maul Tribute buffs no longer persist through death.</p>
+        <h3>Standing economy items</h3>
+        <ul>
+          <li><strong>Nov 19:</strong> Motes of Unstable Magic are soulbound. Do not buy them; they cannot be traded or listed.</li>
+          <li><strong>Nov 20:</strong> dungeon resets capped at 5 per hour (was 10).</li>
+          <li><strong>Nov 25:</strong> Revelation enchant nerfed; Rogue poisons and Blinding Powder are temporarily bind on pickup. Do not buy them to resell.</li>
+          <li><strong>Dec 1:</strong> Stamina gives more health, and bandages, food, and potions restore 25 percent more. That supports consumable demand into the Dec 9 raids.</li>
+        </ul>
+      </details>
     </div>
   </div>
+</details>
 
-  <div class="calls-group" id="closed-calls">
-    <h3 class="calls-group-head">Closed calls</h3>
-    <p class="calls-group-sub">Every closed call, kept short with its grade and the print that would reopen it. None of these is a live call, and none carries a timing line.</p>
-    <div class="grid">
-    <article class="card" data-profs="tailoring leatherworking"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Bags, small: Closed by invalidation</h3>
-      <p>Closed by invalidation at the 2:04 AM run. Its rule was invalidated if the Bags tile spikes above +20%, and the Bags tile printed +31.5% at that run. The tile has since fallen back to -6.9% and the call stays closed. Benchmark was Small Silk Pack, last print US 24s 50c on Nov 12, 2026; size was up to 5g, from the under 10g lane. The under 10g lane holds no open small buys. It reopens only if the tile settles back under +20%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
-    <article class="card" data-profs="enchanting"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Enchanting materials, small: Closed by invalidation</h3>
-      <p>Closed by invalidation on Dec 9, 2026. Its rule was "Invalidated if the TSM tile spikes above +50%", and the Enchanting reagents tile printed +267.2% at that run. That tile print is extreme and likely thin-data (the tile sat at -0.9% to -1.1% all day), so it is not treated as a confirmed item price; the invalidation rule still fired as written. Tile now -47.0%. Benchmark was Strange Dust US 1s 8c (Nov 12, 2026); size was up to 5g. It reopens only if the tile settles back under +50%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
-    <article class="card" data-profs="cooking"><span class="tag avoid">Buy · Closed · Won</span><h3>Buy Cooking 1 to 300: Closed Won</h3>
-      <p>The Timesaver price (Timesaver is a Forever profession cost calculator site) rose through the 4g invalidation line; last print 4g 2s on Nov 21, 2026, still above the line. Reopens only if the cost falls back under 4g.</p></article>
-    <article class="card" data-profs="skinning leatherworking"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Leather and hides, same day: Closed Flat by invalidation</h3>
-      <p>The Leather reagents tile normalized and kept sliding to -42.3% this run after printing an extreme +648.9% at the 2:04 AM run, confirming that print was likely a thin-data tile distortion, not a confirmed item price; the closed sell is not reissued and no buy is issued on a tile print alone.</p></article>
-    <article class="card" data-profs="cooking"><span class="tag avoid">Sell · Closed</span><h3>Sell Cooking reagents into strength: Closed</h3>
-      <p>Tile +12.7% now; a small positive tile does not reissue the closed calls.</p></article>
-    <article class="card" data-profs="mining"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Metal and Stone into strength: Closed Flat</h3>
-      <p>Tile -2.7%, still negative.</p></article>
-    <article class="card" data-profs="cooking fishing"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Food and Drink into strength: Closed Won</h3>
-      <p>Tile +14.6% now.</p></article>
-    <article class="card" data-profs="alchemy"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Potions and Elixirs into strength: Closed Won</h3>
-      <p>Tiles are positive again (Potions +36.8% and Elixirs +36.9%) but no new call is issued on tile prints alone.</p></article>
-    <article class="card" data-profs="engineering"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Explosives and Devices: Closed Won</h3>
-      <p>Tile normalized in the morning and kept sliding to -24.5% this run after printing an extreme +131.1% at the 2:04 AM run, confirming that print was likely a thin-data distortion; the call stays Closed Won and is not reissued. No chasing or stockpiling.</p></article>
-    <article class="card" data-profs="first-aid"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Bandages into strength: Closed Flat</h3>
-      <p>Opened Nov 15, 2026 with the Bandages tile at +15.1% (TSM): sell bandages already held at the median, and do not craft large new batches off one tile reading. Confidence 3/5, Risk Medium, Horizon today only. It was graded Flat on Nov 16, 2026 (the move was too small to clear costs after the cut), and its rule was invalidated if the tile fell back below zero; the tile printed -0.6% at the Nov 16, 2026, 10:04 PM run, which closed the call. Tile -2.2% now; the call stays closed and no new bandage call is issued.</p></article>
+<details class="collapse" id="heatmap">
+  <summary><span>Heat map: what is moving on your house <span class="sum-sub">: Potions +38.9% leads, Enchanting reagents -28.3% is the biggest drop.</span></span></summary>
+  <div class="collapse-body">
+    <p class="sec-intro">Category tiles from TradeSkillMaster for Normal Alliance US, read live Dec 11, 2026, about 7:50 AM CST (Forever and [US] Normal - Alliance verified). A tile is the summary box for a whole category; the percentages rest on about three weeks of Forever history. A tile move is not an item price. Item drill-downs for Herb, Cloth, and Consumables were read this run; Flasks and Phials is a Consumables sub-tile this run at  +5.3%, not a top-level tile, so no top-level tile figure is carried for it; Elemental is +6.1 percent this run; the remaining categories carry no new drill-down. The three extreme tiles from the Dec 10, 2:04 AM run normalized and kept sliding (Leather reagents now -27.7%, Enchanting reagents now -28.3%, Explosives and Devices now -11.2%), confirming they were likely thin-data distortions, not confirmed item prices, and no buy or sell call is built on them.</p>
+    <div class="hm-grid" id="hmGrid" role="group" aria-label="Market heat map. Tiles are sized and coloured by how much each category moved. Activate a tile to see its detail."></div>
+    <div class="hm-detail" id="hmDetail" aria-live="polite">
+      <div class="hm-detail-head"><span class="hm-detail-name" id="hmDetailName">Tap a tile for its drill-down</span><span class="hm-detail-pct" id="hmDetailPct"></span></div>
+      <p class="hm-detail-note" id="hmDetailNote">Tile size follows the size of the move and colour follows the scale below: deep green is rising hard, deep red is falling hard, pale tiles are small moves, and grey is flat. A drill-down is the item list inside one category.</p>
+    </div>
+    <div class="hm-scale" aria-hidden="true"><div class="hm-scale-bar"></div><div class="hm-scale-labels"><span>-60%</span><span>-10%</span><span>0%</span><span>+10%</span><span>+60%</span></div></div>
+    <p style="margin-top:14px">Biggest movers, in plain text: the three extreme tiles from the Dec 10, 2:04 AM run normalized and kept sliding (Leather reagents +648.9% to -27.7%, Enchanting reagents +186.5% to -28.3%, Explosives and Devices +131.1% to -11.2%), confirming they were likely thin-data distortions. Among the ordinary tiles, Potions rose 39.7 percent, the largest tile gain; Elixirs rose 38.7 percent; Herb reagents rose 22.9 percent on raid day three, and Food and Drink rose 10.6 percent; Enchanting reagents fell 42.1 percent, the largest tile drop, Leather reagents fell 40.5 percent, and Explosives and Devices fell 23.4 percent; Bags sits at -7.9 percent (the tile that closed the small Bags buy at the Dec 10, 2:04 AM run when it printed +31.5%). Flasks and Phials is a Consumables sub-tile this run at  +5.3%, not a top-level tile, so no top-level tile figure is carried for it.</p>
+  </div>
+</details>
+
+<details class="collapse" id="buy">
+  <summary><span>Calls for Normal Alliance US <span class="sum-sub">: 2 open graded calls (both Flat Dec 11), 10 closed calls, 2 guidance notes.</span></span></summary>
+  <div class="collapse-body">
+    <p class="sec-intro">The calls are split into <strong>Open now</strong>, <strong>Closed calls</strong>, and <strong>Ongoing guidance, not a call</strong>. A "print" means one recorded price reading for an item. Prices are listing medians from player scans, not confirmed sales. Every open card carries its basis, a benchmark or price line, a size, confidence, risk, horizon, invalidation, and a timing line.</p>
+
+    <div class="calls-group" id="open-now">
+      <h3 class="calls-group-head">Open now</h3>
+      <p class="calls-group-sub">Still live in this edition: one sell, one hold, and watches. No call opens, closes, or flips this run. Two graded calls are Graded Flat on Dec 11, 2026 and continue open. Buy Bags, small, stays in Closed calls (closed by invalidation at the Dec 10, 2:04 AM run). The watches are labelled as watches, not calls.</p>
+      <div class="grid">
+      <article class="card" data-profs="herbalism alchemy"><span class="tag sell">Sell · Open</span><h3>Sell gathered herbs into strength</h3>
+        <p class="graded-badge">Graded Flat on Dec 11, 2026, continues open.</p>
+        <p><strong>Basis:</strong> the Herb category tile is  +21.9% this run and the AH Ledger gold meta, Dec 8, 2026 edition, has Herbs +25% rising as this house's rising gather group. Drill-down highlights (from this run): Grave Moss +280.7%, Blindweed +125.0%, Swiftthistle +121.1%, Dreamfoil +115.6%, Gromsblood +100.7%, Kingsblood +98.8%, Wintersbite +86.6%, Liferoot +70.1%, Wildvine +65.7%, Khadgar's Whisker +56.7%, Purple Lotus +42.9%, Frilled Lichen +38.9%, Black Lotus tile +36.7%, Icecap +29.8%. The spikes are watch only, no chase without a verified item price.</p>
+        <p><strong>Rule:</strong> sell what you gather or already hold. Do not buy herbs to resell; the spikes are thin and fade fast.</p>
+        <p><strong>Price:</strong> sell at the current listing median for each herb you list. <strong>Size:</strong> no gold outlay; this is a sell, not a buy.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+        <div class="callmeta"><span><b>Confidence</b> <span class="conf">3/5</span></span><span><b>Risk</b> <span class="risk-low">Low</span></span><span><b>Horizon</b> While the tile stays positive, into raid week</span><span><b>Invalidated if</b> the Herb tile turns negative for two straight runs, or the next gold meta drops herbs as the rising group.</span></div>
+      </article>
+
+      <article class="card" data-profs="skinning herbalism mining"><span class="tag hold">Hold · Open</span><h3>Hold low-level Scarce materials, at low prices only</h3>
+        <p class="graded-badge">Graded Flat on Dec 11, 2026, continues open.</p>
+        <p><strong>The rule you can check today:</strong> low means at or under the last verified prints: Pristine Leather 4s (Nov 30, 2026), Frilled Lichen 42s (from the Dec 9, 2026, 6:04 AM item page read), Pyrite 2s (Nov 30, 2026), Deviate Scale 1s (Nov 30, 2026). No new verified prints for these items were read this run, so the prints above stand unchanged. Above those prints, do not add.</p>
+        <p><strong>Ceiling check:</strong> Mister Graphed is a vendor who sells this tier of materials at fixed prices, and his 5g ceiling caps what they can ever be worth; never pay near it. Any drill-down tile moves are tile moves, not prices, and change nothing. The Frilled Lichen item page was re-read Dec 9, 2026: Market 42s in the top summary and Auction Stats Market Value 42s on the same page, trend up 51.02 percent, Min Buyout 43s, Historical 30s. The other prints stand from Nov 30, 2026.</p>
+        <p><strong>Size:</strong> hold what you have; any adding stays under the prints above.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+        <div class="callmeta"><span><b>Confidence</b> <span class="conf">3/5</span></span><span><b>Risk</b> <span class="risk-high">High</span></span><span><b>Horizon</b> Dec to Jan</span><span><b>Invalidated if</b> verified item prints rise through the ceiling check or Blizzard changes the vendor prices.</span></div>
+      </article>
+
+      <article class="card" data-profs="tailoring"><span class="tag watch">Watch · Not a call</span><h3>Watch Runecloth</h3>
+        <p>Two points only: the Cloth category tile is -1.9% this run, and Runecloth the item is still negative (-5.4% drill-down this run), so there is no buy call. Detail lives in the heat map drill-down above.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+        <div class="callmeta"><span><b>Confidence</b> <span class="conf">2/5</span></span><span><b>Risk</b> <span class="risk-high">High if chased</span></span></div>
+      </article>
+
+      <article class="card" data-profs="herbalism"><span class="tag watch">Watch · Not a call</span><h3>Watch low-level herb spikes</h3>
+        <p>Grave Moss +280.7%, Blindweed +125.0%, Swiftthistle +121.1%, Dreamfoil +115.6%, Gromsblood +100.7%, Kingsblood +98.8%, Wintersbite +86.6%, Liferoot +70.1%, Wildvine +65.7%, Khadgar's Whisker +56.7%, Purple Lotus +42.9%, Frilled Lichen +38.9%, Icecap +29.8% in the Herb drill-down this run. No chase without a verified item price; these spikes are thin and fade fast.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+      </article>
+
+      <article class="card" data-profs="engineering"><span class="tag watch">Watch · Not a call</span><h3>Watch Explosives and Devices</h3>
+        <p>The tile normalized in the morning and kept sliding to -11.2% this run, after printing an extreme +131.1% at the Dec 10, 2:04 AM run, confirming that print was likely a thin-data distortion. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+      </article>
+
+      <article class="card"><span class="tag watch">Watch · Not a call</span><h3>Watch the Elemental spikes</h3>
+        <p>The Elemental category tile is +6.1% this run, and no item drill-down was read. No chase without a verified item price.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+      </article>
+
+      <article class="card" data-profs="blacksmithing"><span class="tag watch">Watch · Not a call</span><h3>Watch Krol'dok Warplate</h3>
+        <p>Krol'dok Warplate is a new-in-Forever BoE plate set (the Krol'dok Battlegear set, 5 pieces) dropping in Krol'dok Stronghold. Known pieces: Gauntlets (level 40, 300 Armor, +9 Stamina, Equip: +1% chance to Parry), Pauldrons, and Legplates (level 41, 429 Armor, +8 Strength, +19 Stamina, Equip: +8 Defense). Why it is watched: on Dec 1, 2026, one player (Lectured) sold four pieces within an hour on his own house, Gauntlets at 7g 20s each (x2) and Pauldrons at 22g 39s each (x2), about 59g 18s total. Those are one player's sales on his house, not prints for this market. US Normal Alliance print: no verified print from TSM or AH Ledger yet. TSM site search on Dec 11, 2026 again found only Krol'dok Moulding, Krol'dok Compound Key and Krol'dok Ogre Key; searches for the set name and for Gauntlets, Pauldrons and Legplates returned no item results, so there is still no US print yet. Saddlebag Exchange's Alliance Normal statistics (checked Dec 10, 2026) showed Gauntlets at a 2g 46s 99c minimum buyout, 25 listed, about 17 sold a day; that feed is not the TSM or AH Ledger US read this page normally uses, so the US print stays unverified. Cross-market color, other houses only: Gauntlets about 5g 40s market on US PvP Horde (HordeLedger, Nov 30, 2026); Pauldrons about 15g 3s market on US PvP Horde and 19g 99s true value on US RP Alliance (AHPrice). If you loot a piece, this watch tracks what it might fetch. Prices are listing readings, not confirmed sales.</p>
+        <p class="timing">Timing: AH Ledger publishes no best buy or sell hour window for Normal Alliance US, so the call is good at any hour.</p>
+      </article>
+      </div>
+    </div>
+
+    <div class="calls-group" id="closed-calls">
+      <h3 class="calls-group-head">Closed calls</h3>
+      <p class="calls-group-sub">Every closed call, kept short with its grade and the print that would reopen it. None of these is a live call, and none carries a timing line.</p>
+      <div class="grid">
+      <article class="card" data-profs="tailoring leatherworking"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Bags, small: Closed by invalidation</h3>
+        <p>Closed by invalidation at the Dec 10, 2:04 AM run. Its rule was invalidated if the Bags tile spikes above +20%, and the Bags tile printed +31.5% at that run. The tile has since fallen back to -7.9% and the call stays closed. Benchmark was Small Silk Pack, last print US 24s 50c on Nov 12, 2026; size was up to 5g, from the under 10g lane. The under 10g lane holds no open small buys. It reopens only if the tile settles back under +20%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
+      <article class="card" data-profs="enchanting"><span class="tag avoid">Buy · Closed · Invalidated</span><h3>Buy Enchanting materials, small: Closed by invalidation</h3>
+        <p>Closed by invalidation on Dec 9, 2026. Its rule was "Invalidated if the TSM tile spikes above +50%", and the Enchanting reagents tile printed +267.2% at that run. That tile print is extreme and likely thin-data (the tile sat at -0.9% to -1.1% all day), so it is not treated as a confirmed item price; the invalidation rule still fired as written. Tile now -28.3%. Benchmark was Strange Dust US 1s 8c (Nov 12, 2026); size was up to 5g. It reopens only if the tile settles back under +50%. Settles means two straight verified 4-hour runs with the tile under the threshold. The count starts from the Dec 10, 2026 editions, and this call has not reopened yet; it stays closed.</p></article>
+      <article class="card" data-profs="cooking"><span class="tag avoid">Buy · Closed · Won</span><h3>Buy Cooking 1 to 300: Closed Won</h3>
+        <p>The Timesaver price (Timesaver is a Forever profession cost calculator site) rose through the 4g invalidation line; last print 4g 2s on Nov 21, 2026, still above the line. Reopens only if the cost falls back under 4g.</p></article>
+      <article class="card" data-profs="skinning leatherworking"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Leather and hides, same day: Closed Flat by invalidation</h3>
+        <p>The Leather reagents tile normalized and kept sliding to -27.7% this run after printing an extreme +648.9% at the Dec 10, 2:04 AM run, confirming that print was likely a thin-data tile distortion, not a confirmed item price; the closed sell is not reissued and no buy is issued on a tile print alone.</p></article>
+      <article class="card" data-profs="cooking"><span class="tag avoid">Sell · Closed</span><h3>Sell Cooking reagents into strength: Closed</h3>
+        <p>Tile +12.4% now; a small positive tile does not reissue the closed calls.</p></article>
+      <article class="card" data-profs="mining"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Metal and Stone into strength: Closed Flat</h3>
+        <p>Tile -3.2%, still negative.</p></article>
+      <article class="card" data-profs="cooking fishing"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Food and Drink into strength: Closed Won</h3>
+        <p>Tile +10.6% now.</p></article>
+      <article class="card" data-profs="alchemy"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Potions and Elixirs into strength: Closed Won</h3>
+        <p>Tiles are positive again (Potions +38.9% and Elixirs +39.9%) but no new call is issued on tile prints alone.</p></article>
+      <article class="card" data-profs="engineering"><span class="tag avoid">Sell · Closed · Won</span><h3>Sell Explosives and Devices: Closed Won</h3>
+        <p>Tile normalized in the morning and kept sliding to -11.2% this run after printing an extreme +131.1% at the Dec 10, 2:04 AM run, confirming that print was likely a thin-data distortion; the call stays Closed Won and is not reissued. No chasing or stockpiling.</p></article>
+      <article class="card" data-profs="first-aid"><span class="tag avoid">Sell · Closed · Flat</span><h3>Sell Bandages into strength: Closed Flat</h3>
+        <p>Opened Nov 15, 2026 with the Bandages tile at +15.1% (TSM): sell bandages already held at the median, and do not craft large new batches off one tile reading. Confidence 3/5, Risk Medium, Horizon today only. It was graded Flat on Nov 16, 2026 (the move was too small to clear costs after the cut), and its rule was invalidated if the tile fell back below zero; the tile printed -0.6% at the Nov 16, 2026, 10:04 PM run, which closed the call. Tile -2.3% now; the call stays closed and no new bandage call is issued.</p></article>
+      </div>
+    </div>
+
+    <div class="calls-group" id="other-guidance">
+      <h3 class="calls-group-head">Ongoing guidance, not a call</h3>
+      <p class="calls-group-sub">Standing guidance that is neither an open position nor a closed call.</p>
+      <div class="grid">
+      <article class="card" data-profs="enchanting"><span class="tag sell">Check first</span><h3>Disenchant check before you vendor greens</h3>
+        <p>The Enchanting tile normalized in the morning and kept sliding to -28.3% this run after printing an extreme +186.5% at the Dec 10, 2:04 AM run, confirming that print was likely thin-data and not a confirmed item price (drill-downs from the Dec 6, 6:04 AM run: Lesser Magic Essence +19.9%, Strange Dust +8.8% as a tile move, Dream Dust -19.0%, Vision Dust -9.1%, Illusion Dust -33.9%, Soul Dust +2.8%), and the AH Ledger gold meta, Dec 8, 2026 edition, lists Illusion Dust among the fastest sellers game wide at about 37,000 a day near 8s. If the disenchant value beats the vendor price, disenchant; if not, vendor it and move on.</p></article>
+      <article class="card" data-profs="alchemy cooking first-aid"><span class="tag hold">Build by dates</span><h3>Raid-consumable inputs</h3>
+        <p>Follow the basket below: the launch build is closed for new buying, so hold or list what you have. The Dec 1 hotfix made potions, food, and bandages restore 25 percent more, and the Potions (+39.7%) and Elixirs (+38.7%) tiles are strong on raid day three. Buy inside the basket caps; do not pay spike prices.</p></article>
+      </div>
     </div>
   </div>
+</details>
 
-  <div class="calls-group" id="other-guidance">
-    <h3 class="calls-group-head">Ongoing guidance, not a call</h3>
-    <p class="calls-group-sub">Standing guidance that is neither an open position nor a closed call.</p>
-    <div class="grid">
-    <article class="card" data-profs="enchanting"><span class="tag sell">Check first</span><h3>Disenchant check before you vendor greens</h3>
-      <p>The Enchanting tile normalized in the morning and kept sliding to -47.0% this run after printing an extreme +186.5% at the 2:04 AM run, confirming that print was likely thin-data and not a confirmed item price (drill-downs from the Dec 6, 6:04 AM run: Lesser Magic Essence +19.9%, Strange Dust +8.8% as a tile move, Dream Dust -19.0%, Vision Dust -9.1%, Illusion Dust -33.9%, Soul Dust +2.8%), and the AH Ledger gold meta, Dec 8, 2026 edition, lists Illusion Dust among the fastest sellers game wide at about 37,000 a day near 8s. If the disenchant value beats the vendor price, disenchant; if not, vendor it and move on.</p></article>
-    <article class="card" data-profs="alchemy cooking first-aid"><span class="tag hold">Build by dates</span><h3>Raid-consumable inputs</h3>
-      <p>Follow the basket below: the launch build is closed for new buying, so hold or list what you have. The Dec 1 hotfix made potions, food, and bandages restore 25 percent more, and the Potions (+36.8%) and Elixirs (+36.9%) tiles are strong on raid day two. Buy inside the basket caps; do not pay spike prices.</p></article>
+<details class="collapse" id="budget">
+  <summary><span>Budget lanes: which gold a call is allowed to use <span class="sum-sub">: Protected: training ~207g, riding at 40 100g, dual spec at 40 50g, epic riding at 60 1,000g.</span></span></summary>
+  <div class="collapse-body">
+    <p class="sec-intro">Every call on this page belongs to a lane. If a call does not fit your spare gold, it is not a call for you today, whatever its grade.</p>
+    <div class="protect"><b>Protected gold, never used by any call:</b> training about 207g total; riding at level 40, 100g; dual spec at level 40, 50g; epic riding at level 60, 1,000g (Timesaver notes the 1,000g includes a free epic mount).</div>
+    <div class="lanes">
+      <div class="lane"><h3>Under <span class="amt">10g</span></h3><p class="small" style="margin:0">No open small buys live here now.</p>
+        <ul>
+          <li>Buy Bags, small closed by invalidation at the 2:04 AM run on Dec 10, 2026; the tile has since fallen back to -7.9% and the call stays closed; nothing is open in this lane.</li>
+        </ul></div>
+      <div class="lane"><h3><span class="amt">10 to 50g</span></h3><p class="small" style="margin:0">The whole raid basket lives here, split by tranche below.</p>
+        <ul>
+          <li>By Dec 7: up to 25g (launch build, closed).</li>
+          <li>By Dec 9: up to 15g (launch build, closed).</li>
+          <li>By the first weekly reset after Dec 9 (Tue Dec 15): up to 10g, conditional on raid demand still holding at the reset; if demand has cooled, skip it and keep the gold.</li>
+        </ul></div>
+      <div class="lane"><h3><span class="amt">50g+</span></h3><p class="small" style="margin:0">Nothing gets a buy here today.</p>
+        <ul>
+          <li>No call in this edition uses this lane.</li>
+        </ul></div>
     </div>
   </div>
-</section>
-
 </details>
-<details class="trim" id="trim-budget"><summary>Budget lanes: which gold a call is allowed to use</summary>
-<section id="budget">
-  <div class="sec-head"><h2>Budget lanes: which gold a call is allowed to use</h2><p>Every call on this page belongs to a lane. If a call does not fit your spare gold, it is not a call for you today, whatever its grade.</p></div>
-  <div class="protect"><b>Protected gold, never used by any call:</b> training about 207g total; riding at level 40, 100g; dual spec at level 40, 50g; epic riding at level 60, 1,000g (Timesaver notes the 1,000g includes a free epic mount).</div>
-  <div class="lanes">
-    <div class="lane"><h3>Under <span class="amt">10g</span></h3><p class="small" style="margin:0">No open small buys live here now.</p>
+
+<details class="collapse" id="raid-basket">
+  <summary><span>Raid basket: Dec 9 raids <span class="sum-sub">: Launch build closed (Dec 7 + Dec 9, up to 40g); restock by Tue Dec 15, up to 10g, conditional.</span></span></summary>
+  <div class="collapse-body">
+    <p>Barrow Deeps, Hyjal Summit, and Onyxia's Lair opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), and it is now raid day three. The Dec 7 and Dec 9 tranches were the launch build. That build is now complete or expired for new buying: if you already built them, hold or list what you have under the consumable guidance on this page; if you did not build them, do not start building the launch stockpile now. The basket came from the 10 to 50g lane at most, never from the mount fund. A tranche is one dated batch of the build. Every item is capped at 1 to 2 weeks of expected demand. The Black Lotus lesson: in 2020 a Blizzard spawn increase crashed Black Lotus by about 87 percent, so never hoard deep on any single input.</p>
+    <p>Gold split of the 10 to 50g lane: the Dec 7 and Dec 9 tranches were the closed launch build, up to 40g combined (up to 25g plus up to 15g); the restock leg by the first weekly reset after Dec 9 (Tue Dec 15) is up to 10g and conditional. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold. Combined basket spending never goes above the 50g lane ceiling.</p>
+    <div class="basket">
+      <p class="raid-plan">Raid plan: Launch build closed: the Dec 7 and Dec 9 batches were the launch stockpile, up to 40g combined (up to 25g plus up to 15g). Do not start that build now. If you already built it, hold or list the pieces under the consumable guidance; the Black Lotus token rule (token only, at most 1 to 2) and the 50g lane ceiling still stand. The restock leg is by the first weekly reset after Dec 9 (Tue Dec 15), up to 10g. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold.</p>
+      <div class="tranche-head">By Dec 7: Launch build, closed <span>Flask inputs and fire protection first</span></div>
+      <div class="basket-row" data-profs="alchemy herbalism"><span><span class="box" aria-hidden="true"></span><strong>Flask inputs, including Black Lotus.</strong> Black Lotus, TSM item page checked Dec 11, 2026: the page header shows Market 12g 17s, trend up 13.52 percent, quantity 622; the same page's Auction Stats section lists Market Value 13g 85s (up 33.69 percent), available quantity 755, Min Buyout 14g 16s, Historical Price 10g 36s. The two sections of the same page disagree, so treat the token size as the cap either way. Also: fire protection and fire resistance potions and their materials.</span><span class="cap">Up to 25g · Black Lotus token only: at most 1 to 2, never above the 50g ceiling</span></div>
+      <div class="tranche-head">By Dec 9: Launch build, closed <span>Raids opened Dec 9</span></div>
+      <div class="basket-row" data-profs="alchemy"><span><span class="box" aria-hidden="true"></span><strong>Health and mana potions; Waylaid Crate and Craftsman's Writ materials.</strong></span><span class="cap">Up to 15g</span></div>
+      <div class="tranche-head">By the first weekly reset after Dec 9 (Tue Dec 15): Conditional <span>Restock leg, conditional</span></div>
+      <div class="basket-row" data-profs="alchemy cooking fishing"><span><span class="box" aria-hidden="true"></span><strong>Elixirs and raid food.</strong></span><span class="cap">Up to 10g</span><p>Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. This run both tiles are still strongly positive (Potions +38.9%, Elixirs +39.9%). If demand has cooled, skip the restock and keep the gold.</p></div>
+    </div>
+  </div>
+</details>
+
+<details class="collapse" id="scorecard">
+  <summary><span>Scorecard <span class="sum-sub">: Decided calls: 15 Won, 7 Lost (68 percent).</span></span></summary>
+  <div class="collapse-body">
+    <div class="info">
+      <p class="score-headline">Decided calls: 15 Won, 7 Lost (68 percent of decided calls).</p>
+      <p>A call is graded every morning against its benchmark. Returns count after the assumed 5 percent auction house cut (assumed, and unconfirmed for Forever) and the 1 copper minimum deposit. A win must clear its benchmark by more than those round-trip costs. Misses stay on the board.</p>
+      <p class="score-flat">172 further gradings landed Flat. The open graded calls are regraded every morning and usually land Flat; Flat means the call continues open, not that it failed.</p>
+      <p><strong>Latest grading, Dec 11, 2026 (morning run):</strong> Sell gathered herbs into strength Flat (Herb tile  +21.9%), Hold low-level Scarce materials Flat (no new verified prints). Both continue open. Cumulative record: 15 Won, 7 Lost, 174 Flat. Grading is after the 5 percent auction house cut and the 1 copper minimum deposit.</p>
+    </div>
+  </div>
+</details>
+
+<details class="collapse" id="chart">
+  <summary><span>Chart: listed value, Nov 14 to Dec 11 <span class="sum-sub">: 129,147g to 860,443g.</span></span></summary>
+  <div class="collapse-body">
+    <p class="sec-intro">One series only: the AH Ledger economy crawl's listed value for this house, last reading of each day, in gold.</p>
+    <div class="chart-box">
+      <svg viewBox="0 -185 748 470" role="img" aria-label="Line chart of listed value for Normal Alliance US from Nov 14 to Dec 11, 2026. It rises from 129,147 gold on Nov 14 to 860,443 gold on Dec 11, the latest reading. Dec 10 was 850,209 gold, Dec 9 was 747,903 gold, and Dec 8 was 763,488 gold.">
+        <line x1="64" y1="180" x2="729.6" y2="180" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="140" x2="729.6" y2="140" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="100" x2="729.6" y2="100" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="60" x2="729.6" y2="60" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="20" x2="729.6" y2="20" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="-20" x2="729.6" y2="-20" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="-60" x2="729.6" y2="-60" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="-100" x2="729.6" y2="-100" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <line x1="64" y1="-140" x2="729.6" y2="-140" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
+        <text x="58" y="184" text-anchor="end" font-size="11" style="fill:var(--muted)">200k</text>
+        <text x="58" y="144" text-anchor="end" font-size="11" style="fill:var(--muted)">300k</text>
+        <text x="58" y="104" text-anchor="end" font-size="11" style="fill:var(--muted)">400k</text>
+        <text x="58" y="64" text-anchor="end" font-size="11" style="fill:var(--muted)">500k</text>
+        <text x="58" y="24" text-anchor="end" font-size="11" style="fill:var(--muted)">600k</text>
+        <text x="58" y="-16" text-anchor="end" font-size="11" style="fill:var(--muted)">700k</text>
+        <text x="58" y="-56" text-anchor="end" font-size="11" style="fill:var(--muted)">800k</text>
+        <text x="58" y="-96" text-anchor="end" font-size="11" style="fill:var(--muted)">900k</text>
+        <text x="58" y="-136" text-anchor="end" font-size="11" style="fill:var(--muted)">1000k</text>
+        <polyline points="64.0,208.3 88.7,171.5 113.3,165.1 138.0,143.6 162.6,152.7 187.3,142.0 211.9,127.0 236.6,117.8 261.2,111.3 285.9,107.3 310.5,105.1 335.2,87.7 359.8,88.6 384.5,78.6 409.1,63.2 433.8,40.5 458.4,49.3 483.1,42.9 507.7,25.0 532.4,34.2 557.0,14.8 581.7,2.1 606.3,-0.8 631.0,-5.8 655.6,-45.4 680.3,-39.2 704.9,-80.1 729.6,-97.3" fill="none" stroke="#9a7414" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="64" cy="208.3" r="4.5" fill="#9a7414"/>
+        <circle cx="606.3" cy="-0.8" r="4.5" fill="#9a7414"/>
+        <circle cx="631" cy="-5.8" r="4.5" fill="#9a7414"/>
+        <circle cx="655.6" cy="-45.4" r="4.5" fill="#9a7414"/>
+        <circle cx="680.3" cy="-39.2" r="4.5" fill="#9a7414"/>
+        <circle cx="704.9" cy="-80.1" r="4.5" fill="#9a7414"/>
+        <circle cx="729.6" cy="-97.3" r="4.5" fill="#9a7414"/>
+        <text x="64" y="191" font-size="12" font-weight="700" style="fill:var(--ink)">Nov 14: 129,147g</text>
+        <text x="729.6" y="-110" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 11: 860,443g (latest)</text>
+        <text x="701" y="-95" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 10: 850,209g</text>
+        <text x="676" y="-24" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 9: 747,903g</text>
+        <text x="650" y="-60" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 8: 763,488g</text>
+        <text x="625" y="10" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 7: 664,279g</text>
+        <text x="600" y="36" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 6: 652,022g</text>
+        <text x="64" y="272" font-size="11" style="fill:var(--muted)">Nov 14</text>
+        <text x="310" y="272" text-anchor="middle" font-size="11" style="fill:var(--muted)">Nov 24</text>
+        <text x="729.6" y="272" text-anchor="end" font-size="11" style="fill:var(--muted)">Dec 11</text>
+      </svg>
+      <p class="chart-note">Latest: 860,443g on Dec 11, the last reading of the day so far, with the Dec 11 point updated to the latest reading of the day, above 850,209g on Dec 10, 747,903g on Dec 9, and 763,488g on Dec 8. AH Ledger medians shift between crawls as scan windows change, so single-day moves are partly a scan effect, not a confirmed trend. The AH Ledger gold meta page lists this house at a different figure (702,229g in the Dec 8, 2026 edition) from a different crawl window; the two series are never mixed on this page.</p>
+    </div>
+  </div>
+</details>
+
+<details class="collapse" id="context">
+  <summary><span>Market context <span class="sum-sub">: House facts: 860,443g across 274,138 auctions, 2,901,439 units, 7,251 items.</span></span></summary>
+  <div class="collapse-body">
+    <div class="info">
+      <h3>House facts this crawl</h3>
+      <p>AH Ledger economy crawl for Normal Alliance US (crawled Dec 11, 2026, about 6:04 AM CST): 860,443g listed across 274,138 auctions, 2,901,439 units, and 7,251 distinct items; Armor is the biggest share at 30 percent of the house; the house is up 56 percent on the week on this crawl window (scan windows shift between crawls, so week figures move with them); median from 113 scans by 27 players in the last 24 hours, newest scan for this house Dec 10, 9:06 PM UTC; on Normal US, Horde lists 905,598g against Alliance 860,443g, so Horde lists about 5 percent more; all 21 open houses together list 17,045,467g across 4,449,868 auctions, up 69 percent on the week overall, and PvP houses list 69 percent more than Normal. AH Ledger medians shift between crawls as scan windows change. Prices are listing medians from player scans, not confirmed sales.</p>
+    </div>
+    <div class="info" data-profs="blacksmithing herbalism mining engineering">
+      <h3><span class="meta-age">AH Ledger gold meta, Dec 8, 2026 edition</span></h3>
+      <p>For Normal Alliance US, Herbs +25% rising is the rising gather group; Blacksmithing crafts lead with 108 crafts that sell; best craft Sageblade about 56.80g each; 1,955 deal listings at 35 percent or more under the 7 day median; this house is listed at 702,229g on the meta crawl, a different crawl window from the economy crawl figure.</p>
+      <p>Game wide: fastest sellers are Thorium Bar (about 61,000 a day at 15s), Mountain Silversage (about 54,000 a day at 10s), and Illusion Dust (about 37,000 a day at 8s); Engineering parts are falling (typically -25%), so sell them as you get them; 58 percent of items with depth are cheaper than a week ago; the typical crafting margin is 0c.</p>
+    </div>
+    <div class="info">
+      <h3>Sources split, named, not averaged</h3>
       <ul>
-        <li>Buy Bags, small closed by invalidation at the 2:04 AM run on Dec 10, 2026; the tile has since fallen back to -6.9% and the call stays closed; nothing is open in this lane.</li>
-      </ul></div>
-    <div class="lane"><h3><span class="amt">10 to 50g</span></h3><p class="small" style="margin:0">The whole raid basket lives here, split by tranche below.</p>
-      <ul>
-        <li>By Dec 7: up to 25g (launch build, closed).</li>
-        <li>By Dec 9: up to 15g (launch build, closed).</li>
-        <li>By the first weekly reset after Dec 9 (Tue Dec 15): up to 10g, conditional on raid demand still holding at the reset; if demand has cooled, skip it and keep the gold.</li>
-      </ul></div>
-    <div class="lane"><h3><span class="amt">50g+</span></h3><p class="small" style="margin:0">Nothing gets a buy here today.</p>
-      <ul>
-        <li>No call in this edition uses this lane.</li>
-      </ul></div>
+        <li><strong>Enchanting:</strong> TSM tile normalized in the morning and kept sliding to -28.3% this run after printing an extreme +186.5% at the Dec 10, 2:04 AM run, confirming that print was likely thin-data, while the AH Ledger gold meta, Dec 8, 2026 edition, shows no Enchanting rise for this house; different windows, and no call is built on the print.</li>
+        <li><strong>Leather:</strong> TSM Leather reagents normalized and kept sliding to -27.7% this run after printing an extreme +648.9% at the Dec 10, 2:04 AM run, confirming that print was likely thin-data; the AH Ledger gold meta, Dec 8, 2026 edition, Blacksmithing lead is a crafts signal, not a raw leather price signal, and no call is built on the tile print.</li>
+        <li><strong>Herbs:</strong> TSM tile  +21.9% is a short window move; the AH Ledger gold meta, Dec 8, 2026 edition, +25% rising is a week move against the 7 day median. Different measures, same direction.</li>
+        <li><strong>Listed value:</strong> economy crawl 860,443g vs the AH Ledger gold meta page figure 702,229g for this house (Dec 8, 2026 edition, different crawl window); named, never averaged, and the meta figure is never mixed into the chart series.</li>
+        <li><strong>Black Lotus item page:</strong> the page header shows Market 12g 17s, trend up 13.52 percent, quantity 622, while the same page's Auction Stats section lists Market Value 13g 85s (up 33.69 percent), available quantity 755, Min Buyout 14g 16s, Historical Price 10g 36s (TSM item page checked Dec 11, 2026). Two sections of one page; the basket uses the header print and keeps the token cap.</li>
+        <li><strong>Frilled Lichen item page:</strong> the page shows Market 42s in the top summary and Auction Stats Market Value 42s on the same page, so both figures agree this run. The Scarce hold uses 42s.</li>
+        <li><strong>Grave Moss item page:</strong> the page shows two market figures: Market 7s in the top summary and Auction Stats Market Value 5s on the same page.</li>
+        <li><strong>Swiftthistle item page:</strong> the page shows two market figures: Market 8s in the top summary and Auction Stats Market Value 5s on the same page.</li>
+      </ul>
+    </div>
   </div>
-</section>
-
 </details>
-<details class="trim" id="trim-raid-basket"><summary>Raid basket: Dec 9 raids</summary>
-<section id="raid-basket">
-  <div class="sec-head"><h2>Raid basket: Dec 9 raids</h2>
-  <p>Barrow Deeps, Hyjal Summit, and Onyxia's Lair opened Dec 9, 2026 at 3:00 PM PST (5:00 PM Central), and it is now raid day two. The Dec 7 and Dec 9 tranches were the launch build. That build is now complete or expired for new buying: if you already built them, hold or list what you have under the consumable guidance on this page; if you did not build them, do not start building the launch stockpile now. The basket came from the 10 to 50g lane at most, never from the mount fund. A tranche is one dated batch of the build. Every item is capped at 1 to 2 weeks of expected demand. The Black Lotus lesson: in 2020 a Blizzard spawn increase crashed Black Lotus by about 87 percent, so never hoard deep on any single input.</p>
-  <p>Gold split of the 10 to 50g lane: the Dec 7 and Dec 9 tranches were the closed launch build, up to 40g combined (up to 25g plus up to 15g); the restock leg by the first weekly reset after Dec 9 (Tue Dec 15) is up to 10g and conditional. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold. Combined basket spending never goes above the 50g lane ceiling.</p></div>
-  <div class="basket">
-    <p class="raid-plan">Raid plan: Launch build closed: the Dec 7 and Dec 9 batches were the launch stockpile, up to 40g combined (up to 25g plus up to 15g). Do not start that build now. If you already built it, hold or list the pieces under the consumable guidance; the Black Lotus token rule (token only, at most 1 to 2) and the 50g lane ceiling still stand. The restock leg is by the first weekly reset after Dec 9 (Tue Dec 15), up to 10g. Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold.</p>
-    <div class="tranche-head">By Dec 7: Launch build, closed <span>Flask inputs and fire protection first</span></div>
-    <div class="basket-row" data-profs="alchemy herbalism"><span><span class="box" aria-hidden="true"></span><strong>Flask inputs, including Black Lotus.</strong> Black Lotus, TSM item page checked Dec 10, 2026: the page header shows Market 12g 26s, trend up 17.43 percent, quantity 562; the same page's Auction Stats section lists Market Value 13g 69s (up 35.69 percent), available quantity 463, Min Buyout 15g 74s, Historical Price 10g 9s. The two sections of the same page disagree, so treat the token size as the cap either way. Also: fire protection and fire resistance potions and their materials.</span><span class="cap">Up to 25g · Black Lotus token only: at most 1 to 2, never above the 50g ceiling</span></div>
-    <div class="tranche-head">By Dec 9: Launch build, closed <span>Raids opened Dec 9</span></div>
-    <div class="basket-row" data-profs="alchemy"><span><span class="box" aria-hidden="true"></span><strong>Health and mana potions; Waylaid Crate and Craftsman's Writ materials.</strong></span><span class="cap">Up to 15g</span></div>
-    <div class="tranche-head">By the first weekly reset after Dec 9 (Tue Dec 15): Conditional <span>Restock leg, conditional</span></div>
-    <div class="basket-row" data-profs="alchemy cooking fishing"><span><span class="box" aria-hidden="true"></span><strong>Elixirs and raid food.</strong></span><span class="cap">Up to 10g</span><p>Restock leg, conditional: spend the up to 10g only if raid consumable demand is still holding at the reset, checked plainly as the Potions and Elixirs tiles still strongly positive in the Dec 15 editions. If demand has cooled, skip the restock and keep the gold.</p></div>
-  </div>
-</section>
 
-</details>
-<details class="trim" id="trim-scorecard"><summary>Scorecard</summary>
-<section id="scorecard">
-  <div class="sec-head"><h2>Scorecard</h2></div>
-  <div class="info">
-    <p class="score-headline">Decided calls: 15 Won, 7 Lost (68 percent of decided calls).</p>
-    <p>A call is graded every morning against its benchmark. Returns count after the assumed 5 percent auction house cut (assumed, and unconfirmed for Forever) and the 1 copper minimum deposit. A win must clear its benchmark by more than those round-trip costs. Misses stay on the board.</p>
-    <p class="score-flat">170 further gradings landed Flat. The open graded calls are regraded every morning and usually land Flat; Flat means the call continues open, not that it failed.</p>
-    <p><strong>Latest grading, Dec 10, 2026 (morning, this 6:04 AM run):</strong> Sell gathered herbs into strength Flat (Herb tile +21.4%), Hold low-level Scarce materials Flat (no new verified prints). Both continue open. No grading at this 6:04 PM run (daytime and evening run, no grading this run). Cumulative record: 15 Won, 7 Lost, 170 Flat. Grading is after the 5 percent auction house cut and the 1 copper minimum deposit.</p>
+<details class="collapse" id="professions">
+  <summary><span>Profession costs to 300 <span class="sum-sub">: Last priced Nov 21, 2026, treat as stale until re-priced.</span></span></summary>
+  <div class="collapse-body">
+    <p class="sec-intro">Profession costs to 300, Timesaver calculator, US Alliance. Last priced Nov 21, 2026, so treat these as stale until re-priced.</p>
+    <div class="bars">
+      <div class="bar-row" data-profs="cooking"><span>Cooking</span><div class="track"><div class="fill gold" style="width:1%"></div></div><span class="bar-val">4g 2s</span></div>
+      <div class="bar-row" data-profs="first-aid"><span>First Aid</span><div class="track"><div class="fill gold" style="width:4%"></div></div><span class="bar-val">16g 52s+</span></div>
+      <div class="bar-row" data-profs="alchemy"><span>Alchemy</span><div class="track"><div class="fill gold" style="width:7%"></div></div><span class="bar-val">27g 10s+</span></div>
+      <div class="bar-row" data-profs="engineering"><span>Engineering</span><div class="track"><div class="fill blue" style="width:17%"></div></div><span class="bar-val">70g 96s</span></div>
+      <div class="bar-row" data-profs="enchanting"><span>Enchanting</span><div class="track"><div class="fill blue" style="width:18%"></div></div><span class="bar-val">73g 81s+</span></div>
+      <div class="bar-row" data-profs="tailoring"><span>Tailoring</span><div class="track"><div class="fill blue" style="width:54%"></div></div><span class="bar-val">225g</span></div>
+      <div class="bar-row" data-profs="leatherworking"><span>Leatherworking</span><div class="track"><div class="fill blue" style="width:56%"></div></div><span class="bar-val">233g</span></div>
+      <div class="bar-row" data-profs="blacksmithing"><span>Blacksmithing</span><div class="track"><div class="fill blue" style="width:100%"></div></div><span class="bar-val">414g</span></div>
+      <p class="src" style="margin-top:10px">Dual spec costs 50g at level 40 (Timesaver).</p>
+    </div>
   </div>
-</section>
+</details>
 
-</details>
-<details class="trim" id="trim-chart"><summary>Listed value, Normal Alliance US (AH Ledger)</summary>
-<section id="chart">
-  <div class="sec-head"><h2>Listed value, Normal Alliance US (AH Ledger)</h2><p>One series only: the AH Ledger economy crawl's listed value for this house, last reading of each day, in gold.</p></div>
-  <div class="chart-box">
-    <svg viewBox="0 -185 748 470" role="img" aria-label="Line chart of listed value for Normal Alliance US from Nov 14 to Dec 10, 2026. It rises from 129,147 gold on Nov 14 to 850,209 gold on Dec 10, the latest reading. Dec 8 was 763,488 gold, Dec 9 was 747,903 gold, and Dec 7 was 664,279 gold.">
-      <line x1="64" y1="180" x2="729.6" y2="180" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="140" x2="729.6" y2="140" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="100" x2="729.6" y2="100" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="60" x2="729.6" y2="60" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="20" x2="729.6" y2="20" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="-20" x2="729.6" y2="-20" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="-60" x2="729.6" y2="-60" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="-100" x2="729.6" y2="-100" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <line x1="64" y1="-140" x2="729.6" y2="-140" stroke="#8b929e" stroke-opacity=".35" stroke-width="1"/>
-      <text x="58" y="184" text-anchor="end" font-size="11" style="fill:var(--muted)">200k</text>
-      <text x="58" y="144" text-anchor="end" font-size="11" style="fill:var(--muted)">300k</text>
-      <text x="58" y="104" text-anchor="end" font-size="11" style="fill:var(--muted)">400k</text>
-      <text x="58" y="64" text-anchor="end" font-size="11" style="fill:var(--muted)">500k</text>
-      <text x="58" y="24" text-anchor="end" font-size="11" style="fill:var(--muted)">600k</text>
-      <text x="58" y="-16" text-anchor="end" font-size="11" style="fill:var(--muted)">700k</text>
-      <text x="58" y="-56" text-anchor="end" font-size="11" style="fill:var(--muted)">800k</text>
-      <text x="58" y="-96" text-anchor="end" font-size="11" style="fill:var(--muted)">900k</text>
-      <text x="58" y="-136" text-anchor="end" font-size="11" style="fill:var(--muted)">1000k</text>
-      <polyline points="64.0,208.3 89.6,171.5 115.2,165.1 140.8,143.6 166.4,152.7 192.0,142.0 217.6,127.0 243.2,117.8 268.8,111.3 294.4,107.3 320.0,105.1 345.6,87.7 371.2,88.6 396.8,78.6 422.4,63.2 448.0,40.5 473.6,49.3 499.2,42.9 524.8,25.0 550.4,34.2 576.0,14.8 601.6,2.1 627.2,-0.8 652.8,-5.8 678.4,-45.4 704.0,-39.2 729.6,-76.7" fill="none" stroke="#9a7414" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle cx="64" cy="208.3" r="4.5" fill="#9a7414"/>
-      <circle cx="627.2" cy="-0.8" r="4.5" fill="#9a7414"/>
-      <circle cx="652.8" cy="-5.8" r="4.5" fill="#9a7414"/>
-      <circle cx="678.4" cy="-45.4" r="4.5" fill="#9a7414"/>
-      <circle cx="704" cy="-39.2" r="4.5" fill="#9a7414"/>
-      <circle cx="729.6" cy="-76.7" r="4.5" fill="#9a7414"/>
-      <text x="64" y="191" font-size="12" font-weight="700" style="fill:var(--ink)">Nov 14: 129,147g</text>
-      <text x="729.6" y="-89" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 10: 850,209g (latest)</text>
-      <text x="700" y="-20" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 9: 747,903g</text>
-      <text x="674" y="-58" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 8: 763,488g</text>
-      <text x="653" y="16" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 7: 664,279g</text>
-      <text x="627" y="42" text-anchor="end" font-size="12" font-weight="700" style="fill:var(--ink)">Dec 6: 652,022g</text>
-      <text x="64" y="272" font-size="11" style="fill:var(--muted)">Nov 14</text>
-      <text x="320" y="272" text-anchor="middle" font-size="11" style="fill:var(--muted)">Nov 24</text>
-      <text x="729.6" y="272" text-anchor="end" font-size="11" style="fill:var(--muted)">Dec 10</text>
-    </svg>
-    <p class="chart-note">Latest: 850,209g on Dec 10, the latest reading in the daily series (last reading of each day), above 763,488g on Dec 8, 747,903g on Dec 9, and 664,279g on Dec 7. The Dec 10 point is this later same-day crawl (it was 841,793g at the 6:04 PM crawl). AH Ledger medians shift between crawls as scan windows change, so single-day moves are partly a scan effect, not a confirmed trend. The AH Ledger gold meta page lists this house at a different figure (702,229g in the Dec 8, 2026 edition) from a different crawl window; the two series are never mixed on this page.</p>
-  </div>
-</section>
-
-</details>
-<details class="trim" id="trim-context"><summary>Market context</summary>
-<section id="context">
-  <div class="sec-head"><h2>Market context</h2></div>
-  <div class="info">
-    <h3>House facts this crawl</h3>
-    <p>AH Ledger economy crawl for Normal Alliance US (crawled Dec 10, 2026, about 10:04 PM CST): 850,209g listed across 308,408 auctions, 3,183,733 units, and 7,293 distinct items; Armor is the biggest share at 32 percent of the house; the house is up 52 percent on the week on this crawl window (scan windows shift between crawls, so week figures move with them); median from 91 scans by 25 players in the last 24 hours, newest scan for this house Dec 11, 2:31 AM UTC; on Normal US, Horde lists 913,306g against Alliance 850,209g, so Horde lists about 7 percent more; all 22 open houses together list 17,126,771g across 4,549,996 auctions, up 67 percent on the week overall, and PvP houses list 57 percent more than Normal. AH Ledger medians shift between crawls as scan windows change. Prices are listing medians from player scans, not confirmed sales.</p>
-  </div>
-  <div class="info" style="margin-top:12px" data-profs="blacksmithing herbalism mining engineering">
-    <h3><span class="meta-age">AH Ledger gold meta, Dec 8, 2026 edition</span></h3>
-    <p>For Normal Alliance US, Herbs +25% rising is the rising gather group; Blacksmithing crafts lead with 108 crafts that sell; best craft Sageblade about 56.80g each; 1,955 deal listings at 35 percent or more under the 7 day median; this house is listed at 702,229g on the meta crawl, a different crawl window from the economy crawl figure.</p>
-    <p>Game wide: fastest sellers are Thorium Bar (about 61,000 a day at 15s), Mountain Silversage (about 54,000 a day at 10s), and Illusion Dust (about 37,000 a day at 8s); Engineering parts are falling (typically -25%), so sell them as you get them; 58 percent of items with depth are cheaper than a week ago; the typical crafting margin is 0c.</p>
-  </div>
-  <div class="info" style="margin-top:12px">
-    <h3>Sources split, named, not averaged</h3>
-    <ul>
-      <li><strong>Enchanting:</strong> TSM tile normalized in the morning and kept sliding to -47.0% this run after printing an extreme +186.5% at the 2:04 AM run, confirming that print was likely thin-data, while the AH Ledger gold meta, Dec 8, 2026 edition, shows no Enchanting rise for this house; different windows, and no call is built on the print.</li>
-      <li><strong>Leather:</strong> TSM Leather reagents normalized and kept sliding to -42.3% this run after printing an extreme +648.9% at the 2:04 AM run, confirming that print was likely thin-data; the AH Ledger gold meta, Dec 8, 2026 edition, Blacksmithing lead is a crafts signal, not a raw leather price signal, and no call is built on the tile print.</li>
-      <li><strong>Herbs:</strong> TSM tile +22.2% is a short window move; the AH Ledger gold meta, Dec 8, 2026 edition, +25% rising is a week move against the 7 day median. Different measures, same direction.</li>
-      <li><strong>Listed value:</strong> economy crawl 850,209g vs the AH Ledger gold meta page figure 702,229g for this house (Dec 8, 2026 edition, different crawl window); named, never averaged, and the meta figure is never mixed into the chart series.</li>
-      <li><strong>Black Lotus item page:</strong> the page header shows Market 12g 26s, trend up 17.43 percent, quantity 562, while the same page's Auction Stats section lists Market Value 13g 69s (up 35.69 percent), available quantity 463, Min Buyout 15g 74s, Historical Price 10g 9s (TSM item page checked Dec 10, 2026, about 10:05 PM CST). Two sections of one page; the basket uses the header print and keeps the token cap.</li>
-      <li><strong>Frilled Lichen item page:</strong> the page shows Market 42s in the top summary and Auction Stats Market Value 42s on the same page, so both figures agree this run. The Scarce hold uses 42s.</li>
-      <li><strong>Grave Moss item page:</strong> the page shows two market figures: Market 7s in the top summary and Auction Stats Market Value 5s on the same page.</li>
-      <li><strong>Swiftthistle item page:</strong> the page shows two market figures: Market 8s in the top summary and Auction Stats Market Value 5s on the same page.</li>
+<details class="collapse" id="timeline">
+  <summary><span>Key dates <span class="sum-sub">: Nov 4 launch to Dec 11 morning grading.</span></span></summary>
+  <div class="collapse-body">
+    <ul class="dates">
+      <li><span class="d">Nov 4, 2026</span>WoW Forever launches.</li>
+      <li><span class="d">Nov 12, 2026</span>This brief starts. Benchmark prints taken: Small Silk Pack 24s 50c, Strange Dust 1s 8c.</li>
+      <li><span class="d">Nov 13 to 14, 2026</span>The first sell calls grade Won (bags, leather, potions and elixirs, explosives, starter materials).</li>
+      <li><span class="d">Nov 16 to 17, 2026</span>Blizzard hotfixes the Blackmaw Hold farm and confirms exploit gold removal and suspensions for significant abusers.</li>
+      <li><span class="d">Nov 17, 2026</span>Weekly maintenance restores the 1 copper minimum auction house deposit (confirmed live Nov 18).</li>
+      <li><span class="d">Nov 19, 2026</span>Motes of Unstable Magic become soulbound.</li>
+      <li><span class="d">Nov 20, 2026</span>Dungeon resets capped at 5 per hour.</li>
+      <li><span class="d">Nov 22 to 23, 2026</span>Lockbox peeking and partial looting disabled; Blizzard confirms a fix is in work, no ETA.</li>
+      <li><span class="d">Nov 25, 2026</span>Revelation enchant nerf is official; Rogue poisons and Blinding Powder temporarily bind on pickup.</li>
+      <li><span class="d">Dec 1, 2026</span>Stamina and consumable strength hotfix; AH Ledger gold meta Dec 1 edition published.</li>
+      <li><span class="d">Dec 3, 2026</span>Hotfix batch with no economy changes; raid unlock time confirmed.</li>
+      <li><span class="d">Dec 4, 2026</span>Icy Veins reports the Dec 4 hotfixes: Hunter tuning live, Blackmaw Hold and Great Masquerade fixes, further tuning due Dec 7; no economy changes.</li>
+      <li><span class="d">Dec 5, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
+      <li><span class="d">Dec 6, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
+      <li><span class="d">Dec 7, 2026</span>Morning grading: all four open graded calls Flat and continue open; the By Dec 7 raid basket tranche is due today.</li>
+      <li><span class="d">Dec 7, 2026</span>Hotfix: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires being present for the encounter.</li>
+      <li><span class="d">Dec 8, 2026</span>Morning grading: all four open graded calls Flat and continue open; vendor price cut verified (six materials, 80 percent cut).</li>
+      <li><span class="d">Dec 8, 2026</span>AH Ledger gold meta Dec 8, 2026 edition published: Herbs +25%, Blacksmithing 108 crafts, Sageblade about 56.80g, 1,955 deals; next edition Dec 15, 2026.</li>
+      <li><span class="d">Dec 8, 2026</span>Craftsman's Writs become one-time quests with higher reputation and gold rewards; reputation recipe crafting costs cut (hotfix).</li>
+      <li><span class="d">Dec 9, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
+      <li><span class="d">Dec 9, 2026, 3:00 PM PST (5:00 PM Central)</span>Raids opened: Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA weekly reset Dec 15, 2026.</li>
+      <li><span class="d">Dec 9, 2026</span>Buy Enchanting materials, small, closed by invalidation after the Enchanting tile printed +267.2%.</li>
+      <li><span class="d">Dec 10, 2026</span>Morning grading: Sell gathered herbs and Hold Scarce materials Flat and continue open.</li>
+      <li><span class="d">Dec 10, 2026</span>Weekly In Demand gold quest is now Blackrock Legal Records, reported Dec 10, 2026 (Pix Xizzix in Booty Bay, chance at 100 gold).</li>
+      <li><span class="d">Dec 10, 2026</span>AH Ledger free tier 30 day history cap is now in effect; this run's reads were complete with no thinning observed yet.</li>
+      <li><span class="d">Dec 10, 2026</span>Blizzard raid adjustments live: Barrow Deeps and Hyjal Summit trash melee damage down 25 percent, many early boss health pools cut about 20 percent.</li>
+      <li><span class="d">Dec 10, 2026</span>Buy Bags, small, closed by invalidation at the Dec 10, 2:04 AM run after the Bags tile printed +31.5%; tile -7.9% at the Dec 11, 2026, 6:04 AM run, call stays closed.</li>
+      <li><span class="d">Dec 10, 2026</span>Official hotfixes page covers the raid adjustments plus Hunter trap fixes and Warsong Gulch flag capture honor raised to 180; no deposit, bag, or profession cost change.</li>
+      <li><span class="d">Dec 10, 2026</span>Vi.ki gold-farm coverage (normal PvE ruleset, add-on prices, not timed runs): Thorium in Eastern Plaguelands about 79g an hour at a 0.68 sell rate and Gromsblood in Felwood about 59g an hour lead the post-raid farm list.</li>
+      <li><span class="d">Dec 11, 2026</span>Morning grading: Sell gathered herbs and Hold Scarce materials Flat and continue open; the Flat total reaches 174.</li>
+      <li><span class="d">Dec 11, 2026</span>AH Ledger economy crawl lists Normal Alliance US at 860,443g across 274,138 auctions.</li>
     </ul>
   </div>
-</section>
-
 </details>
-<details class="trim" id="trim-professions"><summary>Profession costs</summary>
-<section id="professions">
-  <div class="sec-head"><h2>Profession costs</h2>
-  <p>Profession costs to 300, Timesaver calculator, US Alliance. Last priced Nov 21, 2026, so treat these as stale until re-priced.</p></div>
-  <div class="bars">
-    <div class="bar-row" data-profs="cooking"><span>Cooking</span><div class="track"><div class="fill gold" style="width:1%"></div></div><span class="bar-val">4g 2s</span></div>
-    <div class="bar-row" data-profs="first-aid"><span>First Aid</span><div class="track"><div class="fill gold" style="width:4%"></div></div><span class="bar-val">16g 52s+</span></div>
-    <div class="bar-row" data-profs="alchemy"><span>Alchemy</span><div class="track"><div class="fill gold" style="width:7%"></div></div><span class="bar-val">27g 10s+</span></div>
-    <div class="bar-row" data-profs="engineering"><span>Engineering</span><div class="track"><div class="fill blue" style="width:17%"></div></div><span class="bar-val">70g 96s</span></div>
-    <div class="bar-row" data-profs="enchanting"><span>Enchanting</span><div class="track"><div class="fill blue" style="width:18%"></div></div><span class="bar-val">73g 81s+</span></div>
-    <div class="bar-row" data-profs="tailoring"><span>Tailoring</span><div class="track"><div class="fill blue" style="width:54%"></div></div><span class="bar-val">225g</span></div>
-    <div class="bar-row" data-profs="leatherworking"><span>Leatherworking</span><div class="track"><div class="fill blue" style="width:56%"></div></div><span class="bar-val">233g</span></div>
-    <div class="bar-row" data-profs="blacksmithing"><span>Blacksmithing</span><div class="track"><div class="fill blue" style="width:100%"></div></div><span class="bar-val">414g</span></div>
-    <p class="src" style="margin-top:10px">Dual spec costs 50g at level 40 (Timesaver).</p>
+
+<details class="collapse" id="watchouts">
+  <summary><span>Watch-outs and open questions <span class="sum-sub">: 10 items, including the vendor price cut and two unverified reports.</span></span></summary>
+  <div class="collapse-body">
+    <div class="info">
+      <ul>
+        <li><strong>Explosives and Devices:</strong> the tile normalized in the morning and kept sliding to -11.2% this run after printing an extreme +131.1% at the Dec 10, 2:04 AM run, confirming that print was likely a thin-data distortion. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.</li>
+        <li><strong>Extreme tile prints normalized:</strong> Leather reagents +648.9% to -27.7%, Enchanting reagents +186.5% to -28.3%, and Explosives and Devices +131.1% to -11.2% from the Dec 10, 2:04 AM run normalized and kept sliding, confirming they were likely thin-data tile distortions, not confirmed item prices. No buy or sell call is built on them; the Bags tile's +31.5% spike at the 2:04 AM run fired the small Bags buy's written invalidation rule, and that call stays closed now that the tile is -7.9%.</li>
+        <li><strong>Other consumables:</strong> -7.9% this run.</li>
+        <li><strong>Verified:</strong> six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</li>
+        <li><strong>Datamined, unverified by official notes:</strong> a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, making Nature Resistance gear matter more for the Dec 9 raids.</li>
+        <li><strong>Deposit status:</strong> minimum deposit is 1 copper, live; the deposit watch is closed.</li>
+        <li><strong>Lockboxes:</strong> peeking and partial looting are still disabled (since Nov 22); a fix is in work with no ETA. Treat lockboxes with care until it lands.</li>
+        <li><strong>Unverified:</strong> community reports link account restrictions and a seven day suspension to a Scholomance geometry loot bypass. Blizzard has not confirmed the cause. Given the Blackmaw cleanup, do not use geometry bypasses.</li>
+        <li><strong>Unverified:</strong> a Nov 26 community report claims account action over auction house flipping of Shadow Wrath items. Blizzard has not confirmed it.</li>
+        <li><strong>Open:</strong> whether AH Ledger data actually thins now that the 30 day free tier cap is in effect from Dec 10, 2026. This run's reads were complete with no thinning observed yet. The AH Ledger gold meta, Dec 8, 2026 edition, keeps herbs as the rising group at +25% rising.</li>
+      </ul>
+    </div>
   </div>
-</section>
-
 </details>
-<details class="trim" id="trim-timeline"><summary>Key dates</summary>
-<section id="timeline">
-  <div class="sec-head"><h2>Key dates</h2></div>
-  <ul class="dates">
-    <li><span class="d">Nov 4, 2026</span>WoW Forever launches.</li>
-    <li><span class="d">Nov 12, 2026</span>This brief starts. Benchmark prints taken: Small Silk Pack 24s 50c, Strange Dust 1s 8c.</li>
-    <li><span class="d">Nov 13 to 14, 2026</span>The first sell calls grade Won (bags, leather, potions and elixirs, explosives, starter materials).</li>
-    <li><span class="d">Nov 16 to 17, 2026</span>Blizzard hotfixes the Blackmaw Hold farm and confirms exploit gold removal and suspensions for significant abusers.</li>
-    <li><span class="d">Nov 17, 2026</span>Weekly maintenance restores the 1 copper minimum auction house deposit (confirmed live Nov 18).</li>
-    <li><span class="d">Nov 19, 2026</span>Motes of Unstable Magic become soulbound.</li>
-    <li><span class="d">Nov 20, 2026</span>Dungeon resets capped at 5 per hour.</li>
-    <li><span class="d">Nov 22 to 23, 2026</span>Lockbox peeking and partial looting disabled; Blizzard confirms a fix is in work, no ETA.</li>
-    <li><span class="d">Nov 25, 2026</span>Revelation enchant nerf is official; Rogue poisons and Blinding Powder temporarily bind on pickup.</li>
-    <li><span class="d">Dec 1, 2026</span>Stamina and consumable strength hotfix; AH Ledger gold meta Dec 1 edition published.</li>
-    <li><span class="d">Dec 3, 2026</span>Hotfix batch with no economy changes; raid unlock time confirmed.</li>
-    <li><span class="d">Dec 4, 2026</span>Icy Veins reports the Dec 4 hotfixes: Hunter tuning live, Blackmaw Hold and Great Masquerade fixes, further tuning due Dec 7; no economy changes.</li>
-    <li><span class="d">Dec 5, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
-    <li><span class="d">Dec 6, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
-    <li><span class="d">Dec 7, 2026</span>Morning grading: all four open graded calls Flat and continue open; the By Dec 7 raid basket tranche is due today.</li>
-    <li><span class="d">Dec 7, 2026</span>Hotfix: Bind-on-Pickup boss loot, including the Dire Maul North Tribute chest, now requires being present for the encounter.</li>
-    <li><span class="d">Dec 8, 2026</span>Morning grading: all four open graded calls Flat and continue open; vendor price cut verified (six materials, 80 percent cut).</li>
-    <li><span class="d">Dec 8, 2026</span>AH Ledger gold meta Dec 8, 2026 edition published: Herbs +25%, Blacksmithing 108 crafts, Sageblade about 56.80g, 1,955 deals; next edition Dec 15, 2026.</li>
-    <li><span class="d">Dec 8, 2026</span>Craftsman's Writs become one-time quests with higher reputation and gold rewards; reputation recipe crafting costs cut (hotfix).</li>
-    <li><span class="d">Dec 9, 2026</span>Morning grading: all four open graded calls Flat and continue open.</li>
-    <li><span class="d">Dec 9, 2026, 3:00 PM PST (5:00 PM Central)</span>Raids opened: Barrow Deeps, Hyjal Summit, Onyxia's Lair; first NA weekly reset Dec 15, 2026.</li>
-    <li><span class="d">Dec 9, 2026</span>Buy Enchanting materials, small, closed by invalidation after the Enchanting tile printed +267.2%.</li>
-    <li><span class="d">Dec 10, 2026</span>Morning grading: Sell gathered herbs and Hold Scarce materials Flat and continue open.</li>
-    <li><span class="d">Dec 10, 2026</span>Weekly In Demand gold quest is now Blackrock Legal Records, reported Dec 10, 2026 (Pix Xizzix in Booty Bay, chance at 100 gold).</li>
-    <li><span class="d">Dec 10, 2026</span>AH Ledger free tier 30 day history cap is now in effect; this run's reads were complete with no thinning observed yet.</li>
-    <li><span class="d">Dec 10, 2026</span>Blizzard raid adjustments live: Barrow Deeps and Hyjal Summit trash melee damage down 25 percent, many early boss health pools cut about 20 percent.</li>
-    <li><span class="d">Dec 10, 2026</span>Buy Bags, small, closed by invalidation at the 2:04 AM run after the Bags tile printed +31.5%; tile -6.9% at the 6:04 PM run, call stays closed.</li>
-  </ul>
-</section>
 
+<details class="collapse" id="dec10-note">
+  <summary><span>Dec 10: AH Ledger history cap <span class="sum-sub">: free tier keeps only 30 days of history.</span></span></summary>
+  <div class="collapse-body">
+    <div class="dec10-note"><h2>Dec 10: AH Ledger history cap is now in effect</h2>
+    <p>From Dec 10, 2026, the AH Ledger free tier keeps only 30 days of history; the site licence is $29 a month. TradeSkillMaster figures are unaffected. The cap is now in effect and this run's reads were complete with no thinning observed yet, and no data point on this page was missing behind the cap. Longer-history comparisons (the chart's early points, deal counts, and meta comparisons) may still shift or drop in coming runs. If AH Ledger data actually thins, this note will say what changed rather than dropping silently.</p></div>
+  </div>
 </details>
-<details class="trim" id="trim-watchouts"><summary>Watch-outs and open questions</summary>
-<section id="watchouts">
-  <div class="sec-head"><h2>Watch-outs and open questions</h2></div>
-  <div class="info">
-    <ul>
-      <li><strong>Explosives and Devices:</strong> the tile normalized in the morning and kept sliding to -24.5% this run after printing an extreme +131.1% at the 2:04 AM run, confirming that print was likely a thin-data distortion. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.</li>
-      <li><strong>Extreme tile prints normalized:</strong> Leather reagents +648.9% to -42.3%, Enchanting reagents +186.5% to -47.0%, and Explosives and Devices +131.1% to -24.5% from the 2:04 AM run normalized and kept sliding, confirming they were likely thin-data tile distortions, not confirmed item prices. No buy or sell call is built on them; the Bags tile's +31.5% spike at the 2:04 AM run fired the small Bags buy's written invalidation rule, and that call stays closed now that the tile is -6.9%.</li>
-      <li><strong>Other consumables:</strong> -6.1% this run.</li>
-      <li><strong>Verified:</strong> six end-game dungeon crafting materials, including Golem Heart, lost 80 percent of their vendor value, 2g 50s down to 50s, and the weekly Undermine Satchel vendor items became Bind-on-Pickup the same day; neither change was in Blizzard's Dec 7 notes (Wowhead reporting, checked Dec 8, 2026). Do not vendor-flip those materials.</li>
-      <li><strong>Datamined, unverified by official notes:</strong> a December 8 hotfix file build (1.60.1.71309, via ForeverDB datamining, no official notes yet) raises Nature damage on several Emerald Dream spells, making Nature Resistance gear matter more for the Dec 9 raids.</li>
-      <li><strong>Deposit status:</strong> minimum deposit is 1 copper, live; the deposit watch is closed.</li>
-      <li><strong>Lockboxes:</strong> peeking and partial looting are still disabled (since Nov 22); a fix is in work with no ETA. Treat lockboxes with care until it lands.</li>
-      <li><strong>Unverified:</strong> community reports link account restrictions and a seven day suspension to a Scholomance geometry loot bypass. Blizzard has not confirmed the cause. Given the Blackmaw cleanup, do not use geometry bypasses.</li>
-      <li><strong>Unverified:</strong> a Nov 26 community report claims account action over auction house flipping of Shadow Wrath items. Blizzard has not confirmed it.</li>
-      <li><strong>Open:</strong> whether AH Ledger data actually thins now that the 30 day free tier cap is in effect from Dec 10, 2026. This run's reads were complete with no thinning observed yet. The AH Ledger gold meta, Dec 8, 2026 edition, keeps herbs as the rising group at +25% rising.</li>
+
+<details class="collapse" id="sources">
+  <summary><span>Sources <span class="sum-sub">: TSM, AH Ledger, Timesaver, official hotfix posts.</span></span></summary>
+  <div class="collapse-body">
+    <ul class="sources-list">
+      <li><a href="https://tradeskillmaster.com/forever/us/normal-alliance">TradeSkillMaster Forever, Normal Alliance US</a>: category tiles and drill-downs, read live Dec 11, 2026, about 7:50 AM CST.</li>
+      <li><a href="https://ahledger.com/wow-forever/economy">AH Ledger economy page</a>: listed value, auctions, house comparisons; crawl Dec 11, 2026.</li>
+      <li><a href="https://ahledger.com/guides/gold/meta">AH Ledger gold meta (Dec 8, 2026 edition)</a>: crafting leads, deal counts, fastest sellers.</li>
+      <li>TradeSkillMaster item pages: the Black Lotus print for Normal Alliance US, checked Dec 11, 2026 (page header Market 12g 17s, trend up 13.52 percent, quantity 622; the same page's Auction Stats section lists Market Value 13g 85s, up 33.69 percent, available quantity 755, Min Buyout 14g 16s, Historical Price 10g 36s); the Frilled Lichen print, checked Dec 9, 2026 (Market 42s top summary, Auction Stats Market Value 42s, Min Buyout 43s, Historical 30s, trend up 51.02 percent). From the Dec 9, 2:04 AM run: the Grave Moss print (Market 7s top summary, Auction Stats Market Value 5s, Min Buyout 8s, Historical 1s, trend up 83.53 percent); and the Swiftthistle print (Market 8s top summary, Auction Stats Market Value 5s, Min Buyout 7s, trend up 57.25 percent).</li>
+      <li><a href="https://timesaver.gg/tools/wow-forever/professions">Timesaver</a>: profession costs and the mount and dual spec figures.</li>
+      <li>Official WoW Forever hotfix posts (via Wowhead), newest Dec 9, 2026, the Dec 10, 2026 official Raid Adjustments forum post, and Icy Veins Forever news: hotfixes and the Dec 4 class tuning.</li>
+      <li>ConquestCapped Rogue BRD pickpocket farm guide (updated Dec 4, 2026): about 45 to 65 gold an hour; priced on a PvP realm scan, so it is guidance only, not Normal Alliance US prices.</li>
+      <li>Vi.ki gold-farm coverage (Dec 10, 2026): Thorium in Eastern Plaguelands about 79g an hour at a 0.68 sell rate and Gromsblood in Felwood about 59g an hour lead the post-raid farm list; normal PvE ruleset, add-on prices, not timed runs; coverage, not a call.</li>
     </ul>
+    <p style="margin-top:12px">Check prices yourself: <a href="https://tradeskillmaster.com/forever/us/normal-alliance">TradeSkillMaster Forever</a>, <a href="https://ahledger.com/wow-forever/economy">AH Ledger</a>, <a href="https://timesaver.gg/tools/wow-forever/professions">Timesaver</a>, and Out of Games all publish this house's prices free.</p>
   </div>
-</section>
-
 </details>
-<details class="trim" id="trim-dec10-note"><summary>Dec 10: AH Ledger history cap is now in effect</summary>
-<section id="dec10-note" aria-label="December 10: AH Ledger history cap in effect">
-  <div class="dec10-note"><h2>Dec 10: AH Ledger history cap is now in effect</h2>
-  <p>From Dec 10, 2026, the AH Ledger free tier keeps only 30 days of history; the site licence is $29 a month. TradeSkillMaster figures are unaffected. The cap is now in effect and this run's reads were complete with no thinning observed yet, and no data point on this page was missing behind the cap. Longer-history comparisons (the chart's early points, deal counts, and meta comparisons) may still shift or drop in coming runs. If AH Ledger data actually thins, this note will say what changed rather than dropping silently.</p></div>
-</section>
 
-</details>
-<details class="trim" id="trim-sources"><summary>Sources</summary>
-<section id="sources">
-  <div class="sec-head"><h2>Sources</h2></div>
-  <ul class="sources-list">
-    <li><a href="https://tradeskillmaster.com/forever/us/normal-alliance">TradeSkillMaster Forever, Normal Alliance US</a>: category tiles and drill-downs, read live Dec 10, 2026, about 10:05 PM CST.</li>
-    <li><a href="https://ahledger.com/wow-forever/economy">AH Ledger economy page</a>: listed value, auctions, house comparisons; crawl Dec 10, 2026.</li>
-    <li><a href="https://ahledger.com/guides/gold/meta">AH Ledger gold meta (Dec 8, 2026 edition)</a>: crafting leads, deal counts, fastest sellers.</li>
-    <li>TradeSkillMaster item pages: the Black Lotus print for Normal Alliance US, checked Dec 10, 2026 (page header Market 12g 26s, trend up 17.43 percent, quantity 562; the same page's Auction Stats section lists Market Value 13g 69s, up 35.69 percent, available quantity 463, Min Buyout 15g 74s, Historical Price 10g 9s); the Frilled Lichen print, checked Dec 9, 2026 (Market 42s top summary, Auction Stats Market Value 42s, Min Buyout 43s, Historical 30s, trend up 51.02 percent). From the Dec 9, 2:04 AM run: the Grave Moss print (Market 7s top summary, Auction Stats Market Value 5s, Min Buyout 8s, Historical 1s, trend up 83.53 percent); and the Swiftthistle print (Market 8s top summary, Auction Stats Market Value 5s, Min Buyout 7s, trend up 57.25 percent).</li>
-    <li><a href="https://timesaver.gg/tools/wow-forever/professions">Timesaver</a>: profession costs and the mount and dual spec figures.</li>
-    <li>Official WoW Forever hotfix posts (via Wowhead), newest Dec 9, 2026, the Dec 10, 2026 official Raid Adjustments forum post, and Icy Veins Forever news: hotfixes and the Dec 4 class tuning.</li>
-    <li>ConquestCapped Rogue BRD pickpocket farm guide (updated Dec 4, 2026): about 45 to 65 gold an hour; priced on a PvP realm scan, so it is guidance only, not Normal Alliance US prices.</li>
-  </ul>
-  <p style="margin-top:12px">Check prices yourself: <a href="https://tradeskillmaster.com/forever/us/normal-alliance">TradeSkillMaster Forever</a>, <a href="https://ahledger.com/wow-forever/economy">AH Ledger</a>, <a href="https://timesaver.gg/tools/wow-forever/professions">Timesaver</a>, and Out of Games all publish this house's prices free.</p>
-</section>
-
-</details>
-<details class="trim" id="trim-feedback"><summary>Feedback</summary>
-<section id="feedback">
-  <div class="feedback">
-    <h2>Feedback</h2>
-    <p>Rate the brief, report a wrong price, or flag a missed mover using the feedback form. Suggestions are read and reported to the editor, who decides what changes. Feedback on its own does not change a call, the watchlist, or any part of this brief, and requested items are not automatically added anywhere; any change appears in a new edition, with the data behind it. Feedback is report-only. No reader responses have been received yet.</p>
-    <a class="fb-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeKPkGa6c61ReqyFOGrblAIAX_kMwQbYCDuYwGYnzAtCJLhnA/viewform" target="_blank" rel="noopener">Open the feedback form</a>
+<details class="collapse" id="feedback">
+  <summary><span>Feedback <span class="sum-sub">: Rate the brief or flag a wrong price.</span></span></summary>
+  <div class="collapse-body">
+    <div class="feedback">
+      <h2>Feedback</h2>
+      <p>Rate the brief, report a wrong price, or flag a missed mover using the feedback form. Suggestions are read and reported to the editor, who decides what changes. Feedback on its own does not change a call, the watchlist, or any part of this brief, and requested items are not automatically added anywhere; any change appears in a new edition, with the data behind it. Feedback is report-only. No reader responses have been received yet.</p>
+      <a class="fb-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeKPkGa6c61ReqyFOGrblAIAX_kMwQbYCDuYwGYnzAtCJLhnA/viewform" target="_blank" rel="noopener">Open the feedback form</a>
+    </div>
   </div>
-</section>
+</details>
 
-<footer><p class="small">Edition of Thu Dec 10, 2026, 10:04 PM CST. Prices are listing medians from player scans, not confirmed sales. This page does not update itself between editions; re-check your house before listing.</p></footer>
+<footer><p class="small">Edition of Fri Dec 11, 2026, 6:04 AM CST. Prices are listing medians from player scans, not confirmed sales. This page does not update itself between editions; re-check your house before listing.</p></footer>
 </div>
 
 <script>
 var TILES = [
-  {n:'Cloth reagents', pr:'tailoring', p:'-0.9%', note:'Drill-downs from this run: Runecloth -5.6%, Felcloth +15.8%, Coarse Thread +15.4%, Wool Cloth +8.2%, Silk Cloth +1.0%, Mageweave Cloth +0.5%, Linen Cloth -3.6%, Bolt of Runecloth -6.1%, Fine Thread -3.9%. The tile slipped slightly negative (it was +0.4% at the 2:04 PM run) while Runecloth itself falls; that is why Runecloth stays a watch, not a buy.'},
-  {n:'Cloth armor', pr:'tailoring', p:'-22.9%', note:'No item drill-down this run.'},
-  {n:'Explosives and Devices', pr:'engineering', p:'-26.0%', note:'Normalized in the morning and kept sliding: the tile printed an extreme +131.1% at the 2:04 AM run, normalized to -19.5% in the morning, and is now -24.5%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.'},
-  {n:'Herb reagents', pr:'herbalism alchemy', p:'+22.3%', note:'Drill-down highlights from this run: Swiftthistle +120.1%, Blindweed +117.7%, Dreamfoil +110.2%, Kingsblood +73.9%, Liferoot +66.8%, Khadgar\'s Whisker +56.0%, Firebloom +47.0%, Sungrass +34.1%, Icecap +29.3%. Watch only, no chase; sell what you gather, do not buy spikes to resell.'},
-  {n:'Elixirs', pr:'alchemy', p:'+36.9%', note:'No item drill-down this run; Elixirs and Potions both feed the raid basket. Flasks and Phials was not visible as a tile this run, so no current figure is carried for it.'},
-  {n:'Potions', pr:'alchemy', p:'+36.8%', note:'No item drill-down this run; Elixirs and Potions both feed the raid basket. Flasks and Phials was not visible as a tile this run, so no current figure is carried for it.'},
-  {n:'Bags', pr:'tailoring leatherworking', p:'-9.0%', note:'No item drill-down this run. The tile sits at -6.9% after printing +31.5% at the 2:04 AM run, which closed the small Bags buy by invalidation; the call stays closed. See Closed calls.'},
-  {n:'Cooking reagents', pr:'cooking', p:'+12.7%', note:'No item drill-down this run.'},
-  {n:'Other reagents', pr:'general', p:'+2.7%', note:'No item drill-down this run.'},
-  {n:'Leather reagents', pr:'skinning leatherworking', p:'-45.0%', note:'Normalized and kept sliding: the tile printed an extreme +648.9% at the 2:04 AM run and is now -42.3%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. No buy or sell call is built on it, and the closed same-day leather sell is not reissued. Nov 30 prints stand for the Scarce hold: Pristine Leather 4s, Deviate Scale 1s.'},
-  {n:'Other consumables', pr:'general', p:'-6.5%', note:'No item drill-down this run.'},
-  {n:'Bandages', pr:'first-aid', p:'-2.1%', note:'-2.2% this run. Bandage prices are soft even after the Dec 1 strength buff; relevant to First Aid readers.'},
-  {n:'Food and Drink', pr:'cooking fishing', p:'+11.6%', note:'No item drill-down this run.'},
-  {n:'Enchanting reagents', pr:'enchanting', p:'-47.0%', note:'Normalized and kept sliding: the tile printed an extreme +186.5% at the 2:04 AM run and is now -47.0%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. No new call is built on the print; the small Enchanting buy already closed by invalidation on Dec 9. Drill-downs from the Dec 6, 6:04 AM run: Lesser Magic Essence +19.9%, Strange Dust +8.8% (a tile move, not a price), Soul Dust +2.8%, Dream Dust -19.0%, Vision Dust -9.1%, Illusion Dust -33.9%.'},
-  {n:'Metal and Stone', pr:'mining blacksmithing engineering', p:'-3.0%', note:'No item drill-down this run. Nov 30 Pyrite print 2s stands.'},
-  {n:'Parts', pr:'engineering', p:'-6.1%', note:'No item drill-down this run.'},
-  {n:'Elemental', pr:'general', p:'+5.8%', note:'No item drill-down this run.'}
+  {n:'Cloth reagents', pr:'tailoring', p:'-1.9%', note:'Drill-downs from this run: Runecloth -4.7%, Coarse Thread +15.4%, Felcloth +12.2%, Wool Cloth +8.2%, Silk Cloth +1.0%, Mageweave Cloth +0.5%, Linen Cloth -3.6%, Fine Thread -4.9%, Bolt of Runecloth -5.6%. Runecloth itself is still negative; that is why Runecloth stays a watch, not a buy.'},
+  {n:'Explosives and Devices', pr:'engineering', p:'-11.2%', note:'Normalized in the morning and kept sliding: the tile printed an extreme +131.1% at the Dec 10, 2:04 AM run, normalized through the day, and is now -11.2%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. The old sell call stays Closed Won and is not reissued. No chasing or stockpiling.'},
+  {n:'Herb reagents', pr:'herbalism alchemy', p:' +21.9%', note:'Drill-down highlights from this run: Grave Moss +280.7%, Blindweed +125.0%, Swiftthistle +121.1%, Dreamfoil +115.6%, Gromsblood +100.7%, Kingsblood +98.8%, Wintersbite +86.6%, Liferoot +70.1%, Wildvine +65.7%, Khadgar\'s Whisker +56.7%, Purple Lotus +42.9%, Frilled Lichen +38.9%, Black Lotus tile +36.7%, Icecap +29.8%. Watch only, no chase; sell what you gather, do not buy spikes to resell.'},
+  {n:'Elixirs', pr:'alchemy', p:'+38.7%', note:'No item drill-down this run; Elixirs and Potions both feed the raid basket. Flasks and Phials is a Consumables sub-tile this run at  +5.3%, not a top-level tile, so no top-level tile figure is carried for it.'},
+  {n:'Potions', pr:'alchemy', p:'+39.7%', note:'No item drill-down this run; Elixirs and Potions both feed the raid basket. Flasks and Phials is a Consumables sub-tile this run at  +5.3%, not a top-level tile, so no top-level tile figure is carried for it.'},
+  {n:'Bags', pr:'tailoring leatherworking', p:'-7.9%', note:'No item drill-down this run. The tile sits at -7.9% after printing +31.5% at the Dec 10, 2:04 AM run, which closed the small Bags buy by invalidation; the call stays closed. See Closed calls.'},
+  {n:'Cooking reagents', pr:'cooking', p:'+12.4%', note:'No item drill-down this run.'},
+  {n:'Other reagents', pr:'general', p:'+2.6%', note:'No item drill-down this run.'},
+  {n:'Leather reagents', pr:'skinning leatherworking', p:'-27.7%', note:'Normalized and kept sliding: the tile printed an extreme +648.9% at the Dec 10, 2:04 AM run and is now -27.7%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. No buy or sell call is built on it, and the closed same-day leather sell is not reissued. Nov 30 prints stand for the Scarce hold: Pristine Leather 4s, Deviate Scale 1s.'},
+  {n:'Other consumables', pr:'general', p:'-7.9%', note:'No item drill-down this run.'},
+  {n:'Bandages', pr:'first-aid', p:'-2.3%', note:'-2.3% this run. Bandage prices are soft even after the Dec 1 strength buff; relevant to First Aid readers.'},
+  {n:'Food and Drink', pr:'cooking fishing', p:'+10.6%', note:'No item drill-down this run.'},
+  {n:'Enchanting reagents', pr:'enchanting', p:'-28.3%', note:'Normalized and kept sliding: the tile printed an extreme +186.5% at the Dec 10, 2:04 AM run and is now -28.3%, confirming that print was likely a thin-data tile distortion, not a confirmed item price. No new call is built on the print; the small Enchanting buy already closed by invalidation on Dec 9. Drill-downs from the Dec 6, 6:04 AM run: Lesser Magic Essence +19.9%, Strange Dust +8.8% (a tile move, not a price), Soul Dust +2.8%, Dream Dust -19.0%, Vision Dust -9.1%, Illusion Dust -33.9%.'},
+  {n:'Metal and Stone', pr:'mining blacksmithing engineering', p:'-3.2%', note:'No item drill-down this run. Nov 30 Pyrite print 2s stands.'},
+  {n:'Parts', pr:'engineering', p:'-6.5%', note:'No item drill-down this run.'},
+  {n:'Elemental', pr:'general', p:'+6.1%', note:'No item drill-down this run.'}
 ];
 var PROF_LABELS = {herbalism:'Herbalism',mining:'Mining',skinning:'Skinning',fishing:'Fishing',alchemy:'Alchemy',blacksmithing:'Blacksmithing',enchanting:'Enchanting',engineering:'Engineering',leatherworking:'Leatherworking',tailoring:'Tailoring',cooking:'Cooking','first-aid':'First Aid',general:'General'};
 var selectedProfs = {};
@@ -872,4 +934,3 @@ applyProfFilter();
 </script>
 </body>
 </html>
-</details>
